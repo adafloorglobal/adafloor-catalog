@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Render ADA Floor's public site pages into Markdown + JSON for the open catalog repo.
+
+Only reads public pages of the canonical site; writes local files. Every output
+file carries the source URL and the fetch date so each line can be re-checked.
+"""
+import urllib.request
+import re
+import html
+import json
+import sys
+import datetime
+
+SITE = "https://adafloorprojects.com"
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"}
+TODAY = datetime.date.today().isoformat()
+
+
+def fetch(path, tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(SITE + path, headers=UA)
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as exc:
+            last = exc
+    raise last
+
+
+def strip_tags(fragment):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
+
+
+def table_to_md(tbl):
+    rows = []
+    for tr in re.findall(r"<tr.*?</tr>", tbl, re.S | re.I):
+        cells = [strip_tags(c) for c in re.findall(r"<t[hd].*?>(.*?)</t[hd]>", tr, re.S | re.I)]
+        if cells:
+            rows.append(cells)
+    if not rows:
+        return ""
+    width = max(len(r) for r in rows)
+    out = ["| " + " | ".join((r + [""] * width)[:width]) + " |" for r in rows]
+    out.insert(1, "| " + " | ".join(["---"] * width) + " |")
+    return "\n".join(out)
+
+
+def main_content(doc):
+    start = doc.find("<section")
+    end = doc.find("<footer")
+    body = doc[start:end] if start != -1 else doc
+    body = re.sub(r"<script.*?</script>", "", body, flags=re.S | re.I)
+    body = re.sub(r"<style.*?</style>", "", body, flags=re.S | re.I)
+    body = re.sub(r"<table.*?</table>", lambda m: "\n@@TABLE@@" + table_to_md(m.group(0)) + "\n", body, flags=re.S | re.I)
+    lines = []
+    for m in re.finditer(r"<(h[1-4]|p|li)\b[^>]*>(.*?)</\1>", body, re.S | re.I):
+        kind, raw = m.group(1).lower(), m.group(2)
+        txt = strip_tags(raw)
+        if not txt:
+            continue
+        if kind == "li":
+            lines.append("- " + txt)
+        elif kind == "p":
+            lines.append(txt)
+        else:
+            lines.append("#" * int(kind[1]) + " " + txt)
+    out, seen = [], set()
+    for l in lines:
+        if l.startswith("- ") and l in seen:
+            continue
+        seen.add(l)
+        out.append(l)
+    text = "\n\n".join(out)
+    tables = re.findall(r"@@TABLE@@((?:\|.*\n?)+)", body)
+    if tables:
+        text += "\n\n## Tables on this page\n\n" + "\n\n".join(t.strip() for t in tables)
+    return text
+
+
+def page_markdown(path):
+    doc = fetch(path)
+    m = re.search(r"<title>(.*?)</title>", doc, re.S)
+    title = strip_tags(m.group(1)) if m else path
+    d = re.search(r'<meta name="description" content="(.*?)"', doc)
+    desc = html.unescape(d.group(1)) if d else ""
+    return title, desc, main_content(doc)
+
+
+PAGES = [
+    "/about/", "/construction/", "/construction/hand-tufted-carpet/", "/construction/axminster-carpet/",
+    "/construction/tufted-vs-axminster/", "/specifications/", "/specifications/fire-rating/",
+    "/specifications/test-reports/", "/specifications/shipping-and-packaging/", "/applications/",
+    "/applications/hotel-lobby-carpet/", "/applications/ballroom-carpet/", "/applications/guest-room-carpet/",
+    "/applications/corridor-carpet/", "/applications/mosque-carpet/", "/applications/office-carpet-tiles/",
+    "/applications/residential-majlis-carpet/", "/applications/meeting-room-carpet/", "/markets/",
+    "/markets/saudi-arabia/", "/markets/saudi-arabia/riyadh/", "/markets/saudi-arabia/jeddah/",
+    "/markets/saudi-arabia/dammam/", "/markets/united-arab-emirates/", "/markets/united-arab-emirates/dubai/",
+    "/markets/united-arab-emirates/abu-dhabi/", "/markets/qatar/", "/markets/kuwait/",
+    "/projects/", "/insights/", "/for-partners/", "/contact/",
+]
+
+PROJECTS = [
+    "/banyan-tree-huangshan/", "/banyan-tree-nanjing/", "/banyan-tree-yangshuo/", "/doubletree-wuxi/",
+    "/fairmont-peace-hotel-shanghai/", "/four-seasons-guangzhou/", "/four-seasons-shanghai/",
+    "/hilton-garden-inn-hengqin/", "/intercontinental-qinhuangdao/", "/marriott-shanghai-pudong/",
+    "/ritz-carlton-hong-kong/", "/ritz-carlton-shanghai-pudong/", "/rosewood-guangzhou/",
+    "/royal-pacific-hong-kong/", "/sheraton-huangyan/", "/w-shanghai-the-bund/", "/waldorf-astoria-shanghai/",
+]
+
+
+def run(outdir):
+    index = []
+    failed = []
+    for p in PAGES + PROJECTS:
+        try:
+            title, desc, md = page_markdown(p)
+        except Exception as exc:
+            failed.append((p, str(exc)))
+            print("%-46s FAILED %s" % (p, exc))
+            continue
+        name = p.strip("/").replace("/", "_")
+        with open("%s/%s.md" % (outdir, name), "w") as f:
+            f.write("<!-- source: %s%s | fetched: %s | generated by scripts/refresh.py, do not hand-edit -->\n\n" % (SITE, p, TODAY))
+            f.write(md + "\n")
+        h1 = re.search(r"^# (.*)$", md, re.M)
+        index.append({"path": p, "url": SITE + p, "title": title, "meta_description": desc,
+                      "h1": h1.group(1) if h1 else "", "is_project_page": p in PROJECTS})
+        print("%-46s %6d chars" % (p, len(md)))
+    with open("%s/_pages.json" % outdir, "w") as f:
+        json.dump({"site": SITE, "generated": TODAY, "pages": index, "failed": [f for f, _ in failed]}, f, ensure_ascii=False, indent=1)
+    if failed:
+        print("FAILED PAGES:", len(failed))
+    return index
+
+
+if __name__ == "__main__":
+    run(sys.argv[1] if len(sys.argv) > 1 else ".")
