@@ -1,0 +1,272 @@
+{
+ "site": "https://adafloorprojects.com",
+ "generated": "2026-12-05",
+ "count": 33,
+ "pages": [
+  {
+   "path": "/about/",
+   "url": "https://adafloorprojects.com/about/",
+   "title": "About ADA Floor — Custom Carpet Maker in Shenzhen",
+   "meta_description": "Who makes your carpet, where it is woven, how fibre and quality are decided. Registered entity and production site stated separately.",
+   "h1": "About ADA Floor — the brand, the registered entity, and the workshop behind a custom carpet",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/",
+   "url": "https://adafloorprojects.com/construction/",
+   "title": "Constructions",
+   "meta_description": "Constructions — ADA Floor custom hospitality carpet.",
+   "h1": "Constructions",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/hand-tufted-carpet/",
+   "url": "https://adafloorprojects.com/construction/hand-tufted-carpet/",
+   "title": "Hand Tufted Carpet for Hotels | ADA Floor",
+   "meta_description": "Hotel hand tufted carpet made to your drawing: cut pile, carved relief, wool and viscose. Lobby, lift lobby and majlis work, shipped to the Gulf.",
+   "h1": "Hand tufted carpet — carved, sheared, and finished by hand from your project drawing",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/axminster-carpet/",
+   "url": "https://adafloorprojects.com/construction/axminster-carpet/",
+   "title": "Axminster Carpet: Patterns, Construction, Installation",
+   "meta_description": "Axminster carpet for hotels: how the weave is built, what patterns and colours it holds, roll widths, and installation on site. Custom woven to your spec.",
+   "h1": "Axminster carpet — woven patterned broadloom for hotel floors that have to line up",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/construction/tufted-vs-axminster/",
+   "title": "Tufted vs Axminster Carpet: Hotel Comparison",
+   "meta_description": "Hand tufted vs Axminster carpet: which construction fits your area, your pattern and your lead time. Confirmed capability and unverified items, split.",
+   "h1": "Tufted vs Axminster carpet: which construction fits your area and your schedule",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/",
+   "url": "https://adafloorprojects.com/specifications/",
+   "title": "Hotel Carpet Specifications Explained | ADA Floor",
+   "meta_description": "What hotel carpet spec clauses actually mean: pile height, face weight, density, roll width, tolerance — and what we can document for each.",
+   "h1": "Hotel carpet specifications, translated into what we can actually make and document",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/specifications/fire-rating/",
+   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA",
+   "meta_description": "EN 13501-1, ASTM E648, NFPA 701 and GB 8624: what each carpet fire test measures, when a project asks for it, and why one report cannot cover another.",
+   "h1": "Carpet fire rating for hotels: which standard your specifier is actually asking for",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/specifications/test-reports/",
+   "title": "Carpet Test Reports: What They Prove | ADA Floor",
+   "meta_description": "A third-party carpet test report covers one tested sample, not your whole order. What we ship with an order, what we never will, and why.",
+   "h1": "Carpet test reports: what one document actually proves, and what it does not",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/specifications/shipping-and-packaging/",
+   "title": "Carpet Export Packing, Containers & Incoterms | ADA Floor",
+   "meta_description": "How custom carpet is rolled, packed, and shipped to Gulf projects: roll vs tile packing, container loading, FOB/CIF/DDP risk split, and spare storage.",
+   "h1": "Carpet export packing: how your order leaves the works and what it looks like on arrival",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/",
+   "url": "https://adafloorprojects.com/applications/",
+   "title": "Applications",
+   "meta_description": "Applications — ADA Floor custom hospitality carpet.",
+   "h1": "Applications",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-lobby-carpet/",
+   "title": "Hotel Lobby Carpet: Custom Axminster, Seams, Grit Wear",
+   "meta_description": "Custom hotel lobby carpet for Gulf properties. We build around grit abrasion and seam visibility, not a material list. Specs confirmed before weaving.",
+   "h1": "Hotel Lobby Carpet Built Around Grit and Seams",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/applications/ballroom-carpet/",
+   "title": "Ballroom Carpet for Hotels: Wide Rolls & Fire Rating",
+   "meta_description": "Custom ballroom carpet for hotels and banquet halls. Seamless width, fire standards, rig loading and changeover are handled before weaving starts.",
+   "h1": "Ballroom Carpet Planned Around Width, Fire and Rigging",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/guest-room-carpet/",
+   "title": "Hotel Guest Room Carpet: Colour Match & Quiet Floors",
+   "meta_description": "Custom hotel guest room carpet and carpet tiles for Gulf hotels. Batch colour control, underfoot noise and soiling addressed before weaving.",
+   "h1": "Guest Room Carpet Judged on Shade, Noise and Stains",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/applications/corridor-carpet/",
+   "title": "Hotel Corridor Carpet: Castor Wear, Edges, Tiles",
+   "meta_description": "Custom hotel corridor carpet for Gulf properties. Built for trolley loads, edge fraying and staged replacement with matching tiles.",
+   "h1": "Corridor Carpet Engineered for Trolleys, Edges and Replacement",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/applications/mosque-carpet/",
+   "title": "Mosque Carpet: Rolls, Mihrab Repeats, Qibla Alignment",
+   "meta_description": "Custom mosque carpet in axminster woven and hand-tufted construction. Mihrab repeats, qibla-direction seams, cut pile for bare feet.",
+   "h1": "Mosque Carpet Built Around Prayer Rows, Not Just a Floor",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/applications/office-carpet-tiles/",
+   "title": "Office Carpet Tiles: 50x50, Replacement Lots, Access Floors",
+   "meta_description": "Carpet tiles for offices and fit-outs: 50x50 modules, staggered replacement without shade bands, chair-castor and acoustic performance.",
+   "h1": "Office Carpet Tiles That Can Actually Be Replaced One at a Time",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/residential-majlis-carpet/",
+   "url": "https://adafloorprojects.com/applications/residential-majlis-carpet/",
+   "title": "Majlis Carpet: Wall-to-Wall, L-Shapes, Barefoot Comfort",
+   "meta_description": "Custom majlis carpet for Arabic seating rooms: wall-to-wall runs, L-shaped borders, bound edges, underfoot comfort, sand and cleaning.",
+   "h1": "Majlis Carpet Made for a Room With No Furniture in It",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/meeting-room-carpet/",
+   "title": "Meeting Room & Boardroom Carpet: Borders, Castors, Colour Match",
+   "meta_description": "Custom meeting-room and boardroom carpet: inset borders woven into the piece, dense low pile for task chairs, dye-lot matched to the corridor and reception it opens onto.",
+   "h1": "Meeting Room Carpet Where the Border, the Castors and the Colour Match Are Decided Before Weaving",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/",
+   "url": "https://adafloorprojects.com/markets/",
+   "title": "Markets",
+   "meta_description": "Markets — ADA Floor custom hospitality carpet.",
+   "h1": "Markets",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/",
+   "title": "Carpet Supplier Saudi Arabia | Custom Hotel & Mosque Carpet",
+   "meta_description": "Custom contract carpet for KSA projects: Axminster and hand-tufted builds, batch control, Jeddah/Dammam shipping, export documents, FOB/CIF/DDP.",
+   "h1": "Carpet Supplier for Saudi Arabia Projects: How We Actually Work Into the Kingdom",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/",
+   "title": "Carpet Supplier UAE | Office Tiles & Hotel Refurb Carpet",
+   "meta_description": "Custom carpet for UAE fit-outs: staged container supply, replacement tile lots, Jebel Ali shipping, export documents, FOB/CIF/DDP terms.",
+   "h1": "Carpet Supplier for the UAE: Tiles, Refurb Rolls, and Shipments That Arrive in Phases",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/qatar/",
+   "url": "https://adafloorprojects.com/markets/qatar/",
+   "title": "Carpet Supplier Qatar | Hotel Refurb & Mosque Carpet",
+   "meta_description": "Custom carpet for Qatari projects: refurb-cycle rolls, prayer-hall carpet, Hamad Port shipping, export documents, FOB/CIF terms, staged lots.",
+   "h1": "Carpet Supplier for Qatar: Refurb Cycles, Prayer Halls, and Project-by-Project Supply",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/kuwait/",
+   "url": "https://adafloorprojects.com/markets/kuwait/",
+   "title": "Carpet Supplier Kuwait | Custom Hotel, Mosque and Diwaniya Carpet",
+   "meta_description": "Made-to-order carpet into Kuwait: hotel zones, mosque and majlis fields, EN 13501-1 or ASTM E648 clauses, Shuwaikh shipping, FOB/CIF/DDP, Arabic documentation.",
+   "h1": "Custom Carpet Into Kuwait: Kuwait City, Salmiya and Hawalli Projects",
+   "is_project_page": false
+  },
+  {
+   "path": "/projects/",
+   "url": "https://adafloorprojects.com/projects/",
+   "title": "Hotel Project Records: 17 Five-Star Carpet Projects",
+   "meta_description": "Manufacturing records for seventeen five-star hotels: property, opening date, room count, and the carpet ADA Floor made, from our own project files.",
+   "h1": "Hotel Project Records",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/",
+   "url": "https://adafloorprojects.com/insights/",
+   "title": "Hotel Carpet Buying Guides | ADA Floor",
+   "meta_description": "Buying guides for custom hotel carpet: choosing by area, lead time breakdown, fire ratings explained, and wool versus synthetic for Gulf properties.",
+   "h1": "Hotel carpet buying guides, written from the production side",
+   "is_project_page": false
+  },
+  {
+   "path": "/for-partners/",
+   "url": "https://adafloorprojects.com/for-partners/",
+   "title": "Work With ADA Floor — Specs, Samples, Distribution",
+   "meta_description": "Spec sheets for tender packs, sampling before production, sample packs sent to site, and distribution terms for flooring agents across the Gulf.",
+   "h1": "Work with ADA Floor — specification support, sampling, and partnership terms",
+   "is_project_page": false
+  },
+  {
+   "path": "/contact/",
+   "url": "https://adafloorprojects.com/contact/",
+   "title": "Request a Hotel Carpet Quote | ADA Floor",
+   "meta_description": "Send drawings, room list, and pile spec for a custom hotel carpet quote. Spec sheets, samples, WhatsApp reply to Gulf projects.",
+   "h1": "Request a hotel carpet quote — what to send and what you get back",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/hotel-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-carpet/",
+   "title": "Hotel Carpet Supplier for Gulf Projects | Custom Hospitality Carpet",
+   "meta_description": "Custom hotel carpet specified zone by zone - lobby, ballroom, guest room, corridor - with matched dye batch, thickness and fire standard. Made to your drawing.",
+   "h1": "Hotel Carpet Made as a Project, Not a Catalogue Roll",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
+   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight | ADA Floor",
+   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, compressed refit windows, SABER and SBC 801 context. Made to order; no retail rolls or fitting.",
+   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
+   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah | ADA Floor",
+   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing and batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install in Saudi Arabia.",
+   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
+   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals and fire-standard basis. FOB/CIF, no in-country install.",
+   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
+   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls | ADA Floor",
+   "meta_description": "Dubai project carpet made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code and conformity-scheme context. No Dubai stock or fitting.",
+   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
+   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code documentation context, phased resort refits. No stock, showroom, fitting or rating claims.",
+   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
+   "is_project_page": false
+  }
+ ],
+ "failed": []
+}
