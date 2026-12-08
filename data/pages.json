@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-05",
+ "generated": "2026-12-08",
  "count": 33,
  "pages": [
   {
@@ -15,7 +15,7 @@
    "path": "/construction/",
    "url": "https://adafloorprojects.com/construction/",
    "title": "Constructions",
-   "meta_description": "Constructions — ADA Floor custom hospitality carpet.",
+   "meta_description": "Five constructions ADA Floor produces — hand tufted, Axminster woven, machine tufted, printed, carpet tiles — and which part of a hotel each one suits.",
    "h1": "Constructions",
    "is_project_page": false
   },
@@ -79,7 +79,7 @@
    "path": "/applications/",
    "url": "https://adafloorprojects.com/applications/",
    "title": "Applications",
-   "meta_description": "Applications — ADA Floor custom hospitality carpet.",
+   "meta_description": "Carpet by hotel space: lobby, ballroom, guest room, corridor, mosque, majlis, office tiles. What fails in each area, and how the build is specified for it.",
    "h1": "Applications",
    "is_project_page": false
   },
@@ -151,7 +151,7 @@
    "path": "/markets/",
    "url": "https://adafloorprojects.com/markets/",
    "title": "Markets",
-   "meta_description": "Markets — ADA Floor custom hospitality carpet.",
+   "meta_description": "Where ADA Floor ships project carpet: Saudi Arabia, UAE, Qatar and Kuwait, quoted city by city — ports, inland legs, documents and approval cycles per market.",
    "h1": "Markets",
    "is_project_page": false
   },
