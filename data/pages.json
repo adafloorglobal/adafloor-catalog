@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-10",
- "count": 33,
+ "generated": "2026-12-11",
+ "count": 32,
  "pages": [
   {
    "path": "/about/",
@@ -164,11 +164,51 @@
    "is_project_page": false
   },
   {
+   "path": "/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
+   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight | ADA Floor",
+   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, compressed refit windows, SABER and SBC 801 context. Made to order; no retail rolls or fitting.",
+   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
+   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah | ADA Floor",
+   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing and batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install in Saudi Arabia.",
+   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
+   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals and fire-standard basis. FOB/CIF, no in-country install.",
+   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
+   "is_project_page": false
+  },
+  {
    "path": "/markets/united-arab-emirates/",
    "url": "https://adafloorprojects.com/markets/united-arab-emirates/",
    "title": "Carpet Supplier UAE | Office Tiles & Hotel Refurb Carpet",
    "meta_description": "Custom carpet for UAE fit-outs: staged container supply, replacement tile lots, Jebel Ali shipping, export documents, FOB/CIF/DDP terms.",
    "h1": "Carpet Supplier for the UAE: Tiles, Refurb Rolls, and Shipments That Arrive in Phases",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
+   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls | ADA Floor",
+   "meta_description": "Dubai project carpet made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code and conformity-scheme context. No Dubai stock or fitting.",
+   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
+   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code documentation context, phased resort refits. No stock, showroom, fitting or rating claims.",
+   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
    "is_project_page": false
   },
   {
@@ -217,54 +257,6 @@
    "title": "Request a Hotel Carpet Quote | ADA Floor",
    "meta_description": "Send drawings, room list, and pile spec for a custom hotel carpet quote. Spec sheets, samples, WhatsApp reply to Gulf projects.",
    "h1": "Request a hotel carpet quote — what to send and what you get back",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/hotel-carpet/",
-   "url": "https://adafloorprojects.com/applications/hotel-carpet/",
-   "title": "Hotel Carpet Supplier for Gulf Projects | Custom Hospitality Carpet",
-   "meta_description": "Custom hotel carpet specified zone by zone - lobby, ballroom, guest room, corridor - with matched dye batch, thickness and fire standard. Made to your drawing.",
-   "h1": "Hotel Carpet Made as a Project, Not a Catalogue Roll",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/riyadh/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
-   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight | ADA Floor",
-   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, compressed refit windows, SABER and SBC 801 context. Made to order; no retail rolls or fitting.",
-   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/jeddah/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
-   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah | ADA Floor",
-   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing and batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install in Saudi Arabia.",
-   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/dammam/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
-   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals and fire-standard basis. FOB/CIF, no in-country install.",
-   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/dubai/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
-   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls | ADA Floor",
-   "meta_description": "Dubai project carpet made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code and conformity-scheme context. No Dubai stock or fitting.",
-   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/abu-dhabi/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
-   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code documentation context, phased resort refits. No stock, showroom, fitting or rating claims.",
-   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
    "is_project_page": false
   }
  ],
