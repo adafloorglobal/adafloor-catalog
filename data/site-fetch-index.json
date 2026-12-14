@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "pages": [
   {
    "path": "/about/",
@@ -53,7 +53,7 @@
   {
    "path": "/specifications/fire-rating/",
    "url": "https://adafloorprojects.com/specifications/fire-rating/",
-   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA",
+   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA Floor",
    "meta_description": "EN 13501-1, ASTM E648, NFPA 701 and GB 8624: what each carpet fire test measures, when a project asks for it, and why one report cannot cover another.",
    "h1": "Carpet fire rating for hotels: which standard your specifier is actually asking for",
    "is_project_page": false
@@ -198,7 +198,7 @@
    "path": "/markets/united-arab-emirates/dubai/",
    "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
    "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls",
-   "meta_description": "Dubai project carpet made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code context. No Dubai stock or fitting.",
+   "meta_description": "Dubai project carpet and carpet tiles made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code context. No Dubai stock or fitting.",
    "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
    "is_project_page": false
   },
