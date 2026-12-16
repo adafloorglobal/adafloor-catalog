@@ -17,11 +17,17 @@ file carries the source URL and fetch date in its first line.
 | `catalogue/constructions.md` | Hand tufted vs Axminster, how each is built, where each fits | `/construction/` and its three sub-pages |
 | `catalogue/specifications.md` | Pile weight, density, face fibre, backing, fire-rating structure, test reports, packing and shipping | `/specifications/` and its three sub-pages |
 | `catalogue/applications.md` | Lobby, ballroom, guest room, corridor, mosque, majlis, office tiles, general hotel carpet | `/applications/` and nine sub-pages |
-| `catalogue/markets.md` | Saudi Arabia (Riyadh, Jeddah, Dammam), UAE (Dubai, Abu Dhabi), Qatar, Kuwait | `/markets/` and its sub-pages |
+| `catalogue/markets.md` | Saudi Arabia (Riyadh, Jeddah, Dammam), UAE (Dubai, Abu Dhabi), Qatar, Kuwait, Oman | `/markets/` and its sub-pages |
 | `catalogue/projects.md` | Seventeen delivered project records, each with the room condition and what carried over | `/projects/` and the seventeen project pages |
 | `catalogue/company.md` | About, workshop and licence facts, insights index, partner terms, contact routes | `/about/`, `/insights/`, `/for-partners/`, `/contact/` |
-| `data/pages.json` | URL, title and meta description for every mirrored page | sitemap + page headers |
-| `data/projects.json` | The seventeen project pages as records with title and URL | project pages |
+| `catalogue/pages/` | Full text of every English page: buyer guides, daily articles, each market and application page | live WordPress sitemap, one file per URL |
+| `catalogue/ar/` | The Arabic layer of the same site, full text | `/ar/…` pages from the sitemap |
+| `catalogue/other/` | Homepage and the language landing pages (de, es, fr, it, ja, ko, ms, pt, zh-hans, zh-hant) | sitemap roots |
+| `data/pages.json` | Path and URL of every mirrored page, plus any fetch failures | sitemap |
+| `data/site-fetch-index.json` | URL, title, meta description, H1, language and project flag for every mirrored page | page headers |
+| `data/projects.json` | The seventeen project pages as records with title, meta and URL | project pages |
+
+The page list is derived from the live sitemap on every run, so new articles, market pages and language pages join the mirror automatically.
 
 ## What this catalogue does not claim
 

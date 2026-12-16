@@ -1,270 +1,69 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "pages": [
   {
-   "path": "/about/",
-   "url": "https://adafloorprojects.com/about/",
-   "title": "About ADA Floor — Custom Carpet Maker in Shenzhen",
-   "meta_description": "Who makes your carpet, where it is woven, how fibre and quality are decided. Registered entity and production site stated separately.",
-   "h1": "About ADA Floor — the brand, the registered entity, and the workshop behind a custom carpet",
+   "path": "/how-to-read-a-carpet-spec-sheet/",
+   "url": "https://adafloorprojects.com/how-to-read-a-carpet-spec-sheet/",
+   "title": "How to Read a Hotel Carpet Spec Sheet | ADA Floor",
+   "meta_description": "Pile height, face weight, density, gauge, repeat, tolerance: what each line in a hotel carpet specification controls, and how it gets misread.",
+   "h1": "How to read a hotel carpet spec sheet, line by line",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/construction/",
-   "url": "https://adafloorprojects.com/construction/",
-   "title": "Carpet Construction: Axminster, Hand Tufted, Compared",
-   "meta_description": "Five constructions ADA Floor produces — hand tufted, Axminster woven, machine tufted, printed, carpet tiles — and which part of a hotel each one suits.",
-   "h1": "Constructions",
+   "path": "/carpet-underlay/",
+   "url": "https://adafloorprojects.com/carpet-underlay/",
+   "title": "Carpet Underlay: How It Changes the Floor | ADA Floor",
+   "meta_description": "Underlay decides underfoot feel, impact noise, seam life and what a test report can prove. How to specify it with the carpet, not after.",
+   "h1": "Carpet underlay, and why it changes the floor more than the datasheet does",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/construction/hand-tufted-carpet/",
-   "url": "https://adafloorprojects.com/construction/hand-tufted-carpet/",
-   "title": "Hand Tufted Carpet for Hotels | ADA Floor",
-   "meta_description": "Hotel hand tufted carpet made to your drawing: cut pile, carved relief, wool and viscose. Lobby, lift lobby and majlis work, shipped to the Gulf.",
-   "h1": "Hand tufted carpet — carved, sheared, and finished by hand from your project drawing",
+   "path": "/dye-lots-and-colour-matching/",
+   "url": "https://adafloorprojects.com/dye-lots-and-colour-matching/",
+   "title": "Dye Lots and Carpet Colour Matching | ADA Floor",
+   "meta_description": "Why carpet shade drifts between batches, how metamerism makes a colour change under site lighting, and how lot records support a reorder.",
+   "h1": "Dye lots, shade variation, and why the same colour looks different twice",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/construction/axminster-carpet/",
-   "url": "https://adafloorprojects.com/construction/axminster-carpet/",
-   "title": "Axminster Carpet: Patterns, Construction, Installation",
-   "meta_description": "Axminster carpet for hotels: how the weave is built, what patterns and colours it holds, roll widths, and installation on site. Custom woven to your spec.",
-   "h1": "Axminster carpet — woven patterned broadloom for hotel floors that have to line up",
+   "path": "/curved-and-angled-room-carpet/",
+   "url": "https://adafloorprojects.com/curved-and-angled-room-carpet/",
+   "title": "Carpeting Curved and Angled Rooms | ADA Floor",
+   "meta_description": "Curved walls, column bases and L-shaped majlis floors: how carpet panels are split, seamed, oriented and finished so joins disappear.",
+   "h1": "Carpeting rooms that are not rectangles",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/construction/tufted-vs-axminster/",
-   "url": "https://adafloorprojects.com/construction/tufted-vs-axminster/",
-   "title": "Tufted vs Axminster Carpet: Hotel Comparison",
-   "meta_description": "Hand tufted vs Axminster carpet: which construction fits your area, your pattern and your lead time. Confirmed capability and unverified items, split.",
-   "h1": "Tufted vs Axminster carpet: which construction fits your area and your schedule",
+   "path": "/ada-floor-site-for-gulf-projects/",
+   "url": "https://adafloorprojects.com/ada-floor-site-for-gulf-projects/",
+   "title": "ADA Floor Site for Gulf Carpet Projects | Scope",
+   "meta_description": "What this site covers: custom hotel carpet constructions, specification guidance and enquiry routes for buyers in Saudi Arabia, UAE and Qatar.",
+   "h1": "What this website covers",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/specifications/",
-   "url": "https://adafloorprojects.com/specifications/",
-   "title": "Carpet Specifications: Fire Rating, Tests, Delivery",
-   "meta_description": "What hotel carpet spec clauses actually mean: pile height, face weight, density, roll width, tolerance — and what we can document for each.",
-   "h1": "Hotel carpet specifications, translated into what we can actually make and document",
+   "path": "/how-to-send-us-a-drawing/",
+   "url": "https://adafloorprojects.com/how-to-send-us-a-drawing/",
+   "title": "How to Send Carpet Drawings to ADA Floor",
+   "meta_description": "What to attach with a carpet enquiry — PDF, DWG, SKP, photos or a physical reference piece — and what comes back from us.",
+   "h1": "How to send us a drawing, and what you get back",
+   "lang": "en",
    "is_project_page": false
   },
   {
-   "path": "/specifications/fire-rating/",
-   "url": "https://adafloorprojects.com/specifications/fire-rating/",
-   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA Floor",
-   "meta_description": "EN 13501-1, ASTM E648, NFPA 701 and GB 8624: what each carpet fire test measures, when a project asks for it, and why one report cannot cover another.",
-   "h1": "Carpet fire rating for hotels: which standard your specifier is actually asking for",
+   "path": "/carpet-take-off-net-area-vs-order-quantity/",
+   "url": "https://adafloorprojects.com/carpet-take-off-net-area-vs-order-quantity/",
+   "title": "Carpet Take-Off: Net Area vs Order Quantity",
+   "meta_description": "Why a carpet order is larger than the measured room, where the difference is spent, and how to check a take-off line by line before you approve it.",
+   "h1": "",
+   "lang": "en",
    "is_project_page": false
-  },
-  {
-   "path": "/specifications/test-reports/",
-   "url": "https://adafloorprojects.com/specifications/test-reports/",
-   "title": "Carpet Test Reports: What They Prove | ADA Floor",
-   "meta_description": "A third-party carpet test report covers one tested sample, not your whole order. What we ship with an order, what we never will, and why.",
-   "h1": "Carpet test reports: what one document actually proves, and what it does not",
-   "is_project_page": false
-  },
-  {
-   "path": "/specifications/shipping-and-packaging/",
-   "url": "https://adafloorprojects.com/specifications/shipping-and-packaging/",
-   "title": "Carpet Export Packing, Containers & Incoterms | ADA Floor",
-   "meta_description": "How custom carpet is rolled, packed, and shipped to Gulf projects: roll vs tile packing, container loading, FOB/CIF/DDP risk split, and spare storage.",
-   "h1": "Carpet export packing: how your order leaves the works and what it looks like on arrival",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/",
-   "url": "https://adafloorprojects.com/applications/",
-   "title": "Hotel Carpet Applications: Lobby, Corridor, Mosque, Majlis",
-   "meta_description": "Carpet by hotel space: lobby, ballroom, guest room, corridor, mosque, majlis, office tiles. What fails in each area, and how the build is specified for it.",
-   "h1": "Applications",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/hotel-lobby-carpet/",
-   "url": "https://adafloorprojects.com/applications/hotel-lobby-carpet/",
-   "title": "Hotel Lobby Carpet: Custom Axminster, Seams, Grit Wear",
-   "meta_description": "Custom hotel lobby carpet for Gulf properties. We build around grit abrasion and seam visibility, not a material list. Specs confirmed before weaving.",
-   "h1": "Hotel Lobby Carpet Built Around Grit and Seams",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/ballroom-carpet/",
-   "url": "https://adafloorprojects.com/applications/ballroom-carpet/",
-   "title": "Ballroom Carpet for Hotels: Wide Rolls & Fire Rating",
-   "meta_description": "Custom ballroom carpet for hotels and banquet halls. Seamless width, fire standards, rig loading and changeover are handled before weaving starts.",
-   "h1": "Ballroom Carpet Planned Around Width, Fire and Rigging",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/guest-room-carpet/",
-   "url": "https://adafloorprojects.com/applications/guest-room-carpet/",
-   "title": "Hotel Guest Room Carpet: Colour Match & Quiet Floors",
-   "meta_description": "Custom hotel guest room carpet and carpet tiles for Gulf hotels. Batch colour control, underfoot noise and soiling addressed before weaving.",
-   "h1": "Guest Room Carpet Judged on Shade, Noise and Stains",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/corridor-carpet/",
-   "url": "https://adafloorprojects.com/applications/corridor-carpet/",
-   "title": "Hotel Corridor Carpet: Castor Wear, Edges, Tiles",
-   "meta_description": "Custom hotel corridor carpet for Gulf properties. Built for trolley loads, edge fraying and staged replacement with matching tiles.",
-   "h1": "Corridor Carpet Engineered for Trolleys, Edges and Replacement",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/mosque-carpet/",
-   "url": "https://adafloorprojects.com/applications/mosque-carpet/",
-   "title": "Mosque Carpet: Rolls, Mihrab Repeats, Qibla Alignment",
-   "meta_description": "Custom mosque carpet in axminster woven and hand-tufted construction. Mihrab repeats, qibla-direction seams, cut pile for bare feet.",
-   "h1": "Mosque Carpet Built Around Prayer Rows, Not Just a Floor",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/office-carpet-tiles/",
-   "url": "https://adafloorprojects.com/applications/office-carpet-tiles/",
-   "title": "Office Carpet Tiles: 50x50, Replacement Lots, Access Floors",
-   "meta_description": "Carpet tiles for offices and fit-outs: 50x50 modules, staggered replacement without shade bands, chair-castor and acoustic performance.",
-   "h1": "Office Carpet Tiles That Can Actually Be Replaced One at a Time",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/residential-majlis-carpet/",
-   "url": "https://adafloorprojects.com/applications/residential-majlis-carpet/",
-   "title": "Majlis Carpet: Wall-to-Wall, L-Shapes, Barefoot Comfort",
-   "meta_description": "Custom majlis carpet for Arabic seating rooms: wall-to-wall runs, L-shaped borders, bound edges, underfoot comfort, sand and cleaning.",
-   "h1": "Majlis Carpet Made for a Room With No Furniture in It",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/meeting-room-carpet/",
-   "url": "https://adafloorprojects.com/applications/meeting-room-carpet/",
-   "title": "Meeting Room and Boardroom Carpet: Castors and Borders",
-   "meta_description": "Custom meeting-room and boardroom carpet: inset borders woven into the piece, dense low pile for task chairs, dye-lot matched to the corridor it opens onto.",
-   "h1": "Meeting Room Carpet Where the Border, the Castors and the Colour Match Are Decided Before Weaving",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/",
-   "url": "https://adafloorprojects.com/markets/",
-   "title": "Carpet for Saudi, UAE, Qatar, Kuwait and Oman Projects",
-   "meta_description": "Where ADA Floor ships project carpet: Saudi Arabia, UAE, Qatar and Kuwait, quoted city by city — ports, inland legs, documents and approval cycles per market.",
-   "h1": "Markets",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/",
-   "title": "Carpet Supplier Saudi Arabia | Custom Hotel & Mosque Carpet",
-   "meta_description": "Custom contract carpet for KSA projects: Axminster and hand-tufted builds, batch control, Jeddah/Dammam shipping, export documents, FOB/CIF/DDP.",
-   "h1": "Carpet Supplier for Saudi Arabia Projects: How We Actually Work Into the Kingdom",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/riyadh/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
-   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight",
-   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, refit windows, SABER and SBC 801 context. Made to order; no retail rolls.",
-   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/jeddah/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
-   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah",
-   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing, batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install.",
-   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/dammam/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
-   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals, fire basis. FOB/CIF, no local install.",
-   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/",
-   "title": "Carpet Supplier UAE | Office Tiles & Hotel Refurb Carpet",
-   "meta_description": "Custom carpet for UAE fit-outs: staged container supply, replacement tile lots, Jebel Ali shipping, export documents, FOB/CIF/DDP terms.",
-   "h1": "Carpet Supplier for the UAE: Tiles, Refurb Rolls, and Shipments That Arrive in Phases",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/dubai/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
-   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls",
-   "meta_description": "Dubai project carpet and carpet tiles made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code context. No Dubai stock or fitting.",
-   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/abu-dhabi/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
-   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code context, phased resort refits. No stock, showroom or fitting claims.",
-   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/qatar/",
-   "url": "https://adafloorprojects.com/markets/qatar/",
-   "title": "Carpet Supplier Qatar | Hotel Refurb & Mosque Carpet",
-   "meta_description": "Custom carpet for Qatari projects: refurb-cycle rolls, prayer-hall carpet, Hamad Port shipping, export documents, FOB/CIF terms, staged lots.",
-   "h1": "Carpet Supplier for Qatar: Refurb Cycles, Prayer Halls, and Project-by-Project Supply",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/kuwait/",
-   "url": "https://adafloorprojects.com/markets/kuwait/",
-   "title": "Carpet Supplier Kuwait: Hotel, Mosque, Diwaniya | ADA Floor",
-   "meta_description": "Made-to-order carpet into Kuwait: hotel zones, mosque and majlis fields, EN 13501-1 or ASTM E648 clauses, Shuwaikh shipping, FOB/CIF/DDP, Arabic documentation.",
-   "h1": "Custom Carpet Into Kuwait: Kuwait City, Salmiya and Hawalli Projects",
-   "is_project_page": false
-  },
-  {
-   "path": "/projects/",
-   "url": "https://adafloorprojects.com/projects/",
-   "title": "Hotel Project Records: 17 Five-Star Carpet Projects",
-   "meta_description": "Manufacturing records for seventeen five-star hotels: property, opening date, room count, and the carpet ADA Floor made, from our own project files.",
-   "h1": "Hotel Project Records",
-   "is_project_page": false
-  },
-  {
-   "path": "/insights/",
-   "url": "https://adafloorprojects.com/insights/",
-   "title": "Hotel Carpet Buying Notes: Price, Lead Time, Fire Ratings",
-   "meta_description": "Buying guides for custom hotel carpet: choosing by area, lead time breakdown, fire ratings explained, and wool versus synthetic for Gulf properties.",
-   "h1": "Hotel carpet buying guides, written from the production side",
-   "is_project_page": false
-  },
-  {
-   "path": "/for-partners/",
-   "url": "https://adafloorprojects.com/for-partners/",
-   "title": "Work With ADA Floor — Specs, Samples, Distribution",
-   "meta_description": "Spec sheets for tender packs, sampling before production, sample packs sent to site, and distribution terms for flooring agents across the Gulf.",
-   "h1": "Work with ADA Floor — specification support, sampling, and partnership terms",
-   "is_project_page": false
-  },
-  {
-   "path": "/contact/",
-   "url": "https://adafloorprojects.com/contact/",
-   "title": "Request a Hotel Carpet Quote | ADA Floor",
-   "meta_description": "Send drawings, room list, and pile spec for a custom hotel carpet quote. Spec sheets, samples, WhatsApp reply to Gulf projects.",
-   "h1": "Request a hotel carpet quote — what to send and what you get back",
-   "is_project_page": false
-  },
-  {
-   "path": "/banyan-tree-huangshan/",
-   "url": "https://adafloorprojects.com/banyan-tree-huangshan/",
-   "title": "Banyan Tree Huangshan Ink-Wash Carpet",
-   "meta_description": "Huizhou architecture above Lucun village: white and wood floors with ink-wash motifs, sized guest room pieces and a bamboo-shadow series in two phases.",
-   "h1": "Banyan Tree Huangshan: Ink Wash on the Floor",
-   "is_project_page": true
   },
   {
    "path": "/banyan-tree-nanjing/",
@@ -272,6 +71,7 @@
    "title": "Banyan Tree Nanjing Bamboo Shadow Carpet",
    "meta_description": "A resort in an abandoned limestone quarry at Tangshan: a bamboo-shadow carpet language, a lobby master rug and a sized guest room series.",
    "h1": "Banyan Tree Nanjing Garden Expo: Bamboo Shadow",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -280,6 +80,7 @@
    "title": "Banyan Tree Yangshuo Lobby Carpet",
    "meta_description": "Guilin karst outside, Gui-north vernacular inside: a muted beige, grey and ink-green floor under small grey tiles, sloping roofs and timber lattice.",
    "h1": "Banyan Tree Yangshuo: Living Inside a Landscape Painting",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -288,6 +89,7 @@
    "title": "DoubleTree by Hilton Wuxi Ginkgo Carpet",
    "meta_description": "412 rooms on one visual motif: a ginkgo leaf programme running from the lobby panorama to bed-end runners and corridor tree-bark repeats in Wuxi.",
    "h1": "DoubleTree by Hilton Wuxi: One Motif at Three Scales",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -296,6 +98,7 @@
    "title": "Fairmont Peace Hotel Shanghai Carpet Project",
    "meta_description": "984.4 m² of seven-millimetre, 80 percent wool Axminster in twelve colours, woven to answer a 1929 Art Deco lobby on the Shanghai Bund.",
    "h1": "Fairmont Peace Hotel Shanghai: Woven Against 1929",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -304,6 +107,7 @@
    "title": "Four Seasons Hotel Guangzhou Carpet Project",
    "meta_description": "Carpet for the top thirty floors of Guangzhou IFC: a 30-storey glass atrium lobby, solid-field guest room floors and a ginkgo corridor runner.",
    "h1": "Four Seasons Hotel Guangzhou: Carpet for the Top Thirty Floors",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -312,6 +116,7 @@
    "title": "Four Seasons Shanghai Atrium Lobby Carpet",
    "meta_description": "Greater Chinas first Four Seasons, on Weihai Road in Jingan: deep wood and warm gold floors under an alabaster-lit atrium, with a ginkgo corridor runner.",
    "h1": "Four Seasons Shanghai: The Sound Absorber",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -320,6 +125,7 @@
    "title": "Hilton Garden Inn Hengqin Lobby Carpet",
    "meta_description": "The first Hilton-brand hotel in Hengqin: carpet as the warm acoustic base between a glass lobby and the all-day dining room, in 158 rooms.",
    "h1": "Hilton Garden Inn Hengqin: Shared Space, Warm Floor",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -328,6 +134,7 @@
    "title": "InterContinental Qinhuangdao Sea-View Carpet",
    "meta_description": "A 2024 Vignette Collection resort on the Bohai coast: low-saturation blue-grey and linen carpet tones that echo the sea outside 288 sea-view rooms.",
    "h1": "InterContinental Qinhuangdao: A Coast Palette Underfoot",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -336,6 +143,7 @@
    "title": "Shanghai Pudong Marriott Corridor Carpet",
    "meta_description": "A business-flagship fit-out in the Biyun international community: dark wood corridors, warm grey public floors and suite lounges carried by one carpet language.",
    "h1": "Shanghai Pudong Marriott: Business Flagship, Quiet Floors",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -344,6 +152,7 @@
    "title": "Ritz-Carlton Hong Kong Harbour-View Carpet",
    "meta_description": "Floors 102 to 118 of the ICC: an understated floor that plays its underfoot role between a 103rd-floor ceiling mural and Victoria Harbour.",
    "h1": "The Ritz-Carlton Hong Kong: The Underfoot Role",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -352,6 +161,7 @@
    "title": "Ritz-Carlton Shanghai Pudong Carpet Project",
    "meta_description": "A fifth-elevation floor in 1930s Shanghai Art Deco: dark, geometric and symmetrical carpet against brass, black marble and velvet above the IFC in Pudong.",
    "h1": "The Ritz-Carlton Shanghai, Pudong: The Fifth Elevation",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -360,6 +170,7 @@
    "title": "Rosewood Guangzhou Lobby and Suite Carpet",
    "meta_description": "Carpet 530 metres above Guangzhou, under a rice-paper flower-bed installation: rose-toned lobby fields and suite floors that hold a dialogue with the art.",
    "h1": "Rosewood Guangzhou: Carpet Beneath the Flower Bed",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -368,6 +179,7 @@
    "title": "Royal Pacific Hotel Tsim Sha Tsui Carpet",
    "meta_description": "673 rooms at the China Ferry Terminal, refurbished 2012: two carpet dialects, one for the Sea View wing and one for the Garden View wing.",
    "h1": "Royal Pacific Hotel and Towers: Two Dialects, One Property",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -376,6 +188,7 @@
    "title": "Sheraton Huangyan Corridor and Lift Lobby Carpet",
    "meta_description": "A 2023 Sheraton renewal in Taizhou: a geometric Tide Rising in the East runner for corridors and lift lobbies, answering a river sculpture outside the door.",
    "h1": "Sheraton Huangyan: One Motif, Two Directions",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -384,6 +197,7 @@
    "title": "W Shanghai The Bund Colour and Mirror Carpet",
    "meta_description": "A hotel built on Shanghai Haipai culture: bold colour and mirrored surfaces, and the carpet that forms the understated base under the theatre.",
    "h1": "W Shanghai, The Bund: The Base Under the Theatre",
+   "lang": "en",
    "is_project_page": true
   },
   {
@@ -392,7 +206,1322 @@
    "title": "Waldorf Astoria Shanghai on the Bund",
    "meta_description": "The 1911 Shanghai Club building, reopened 2010: carpet programme KD-10039, answering black-and-white marble corridors and Victorian rooms.",
    "h1": "Waldorf Astoria Shanghai: Programme KD-10039",
+   "lang": "en",
    "is_project_page": true
+  },
+  {
+   "path": "/banyan-tree-huangshan/",
+   "url": "https://adafloorprojects.com/banyan-tree-huangshan/",
+   "title": "Banyan Tree Huangshan Ink-Wash Carpet",
+   "meta_description": "Huizhou architecture above Lucun village: white and wood floors with ink-wash motifs, sized guest room pieces and a bamboo-shadow series in two phases.",
+   "h1": "Banyan Tree Huangshan: Ink Wash on the Floor",
+   "lang": "en",
+   "is_project_page": true
+  },
+  {
+   "path": "/before-a-carpet-container-clears-in-saudi-arabia/",
+   "url": "https://adafloorprojects.com/before-a-carpet-container-clears-in-saudi-arabia/",
+   "title": "Before a Carpet Container Clears in Saudi Arabia",
+   "meta_description": "Five Saudi import rules that stall a hotel carpet shipment: importer-only conformity registration, origin marking, palletised cargo and Fasah timing.",
+   "h1": "Hotel Carpet Shipping to Saudi Arabia: What Is Settled Before the Container Moves",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/minimum-order-quantity-and-splitting-a-carpet-order/",
+   "url": "https://adafloorprojects.com/minimum-order-quantity-and-splitting-a-carpet-order/",
+   "title": "Carpet Order Minimums and Where to Split an Order",
+   "meta_description": "Why a made-to-order hotel carpet has no published minimum, what actually bounds a quantity, and how to choose where a phased project splits.",
+   "h1": "Minimum Order Quantity for Custom Hotel Carpet, and Where Splitting an Order Helps",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/carpet-approval-samples-what-each-round-decides/",
+   "url": "https://adafloorprojects.com/carpet-approval-samples-what-each-round-decides/",
+   "title": "Carpet Approval Samples: What Each Round Decides",
+   "meta_description": "How many rounds a custom hotel carpet sample takes, what each one settles, and why a colour approved in a photograph does not survive the room.",
+   "h1": "Carpet Samples for Hotel Projects: What Each Approval Round Actually Decides",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/who-provides-the-carpet-fire-rating-on-a-gulf-project/",
+   "url": "https://adafloorprojects.com/who-provides-the-carpet-fire-rating-on-a-gulf-project/",
+   "title": "Who Provides the Carpet Fire Rating on a Gulf Hotel Project",
+   "meta_description": "No supplier decides a carpet fire rating. Who writes the clause, who tests, who signs, who accepts - and where the chain breaks on a Gulf job.",
+   "h1": "Who Provides the Carpet Fire Rating on a Gulf Hotel Project",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/carpet-tile-backing-and-lay-direction/",
+   "url": "https://adafloorprojects.com/carpet-tile-backing-and-lay-direction/",
+   "title": "Carpet Tile Backing and Lay Direction: What to Specify",
+   "meta_description": "Which backing system and which lay pattern a hotel tile floor needs, how to judge both before sampling, and the trade-off a quarter-turn layout forces.",
+   "h1": "Carpet Tiles on a Hotel Project: Backing, Lay Direction and What to Specify",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/hotel-carpet-installation-in-the-gulf/",
+   "url": "https://adafloorprojects.com/hotel-carpet-installation-in-the-gulf/",
+   "title": "Hotel Carpet Installation in the Gulf: Who Fits It",
+   "meta_description": "No in-house fitting crews in the Gulf and no named installing partners. What a carpet handover covers, and the seam decision to make before production.",
+   "h1": "Hotel Carpet Installation in the Gulf: Who Is Responsible for Which Part",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/reading-a-hotel-carpet-supply-record/",
+   "url": "https://adafloorprojects.com/reading-a-hotel-carpet-supply-record/",
+   "title": "Reading a Hotel Carpet Supply Record Before You Specify",
+   "meta_description": "A published hotel carpet supply record settles some questions for a Gulf project and leaves four open. Here is how to tell which is which before you specify.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/wall-to-wall-carpet-hotel-projects/",
+   "url": "https://adafloorprojects.com/wall-to-wall-carpet-hotel-projects/",
+   "title": "Wall to Wall Carpet Hotel Projects: Roll Goods or Tiles",
+   "meta_description": "What wall to wall fixes on a hotel floor, what it leaves open, and how to choose roll goods or tile zone by zone before the schedule is issued.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/carpet-transshipment-in-the-gulf/",
+   "url": "https://adafloorprojects.com/carpet-transshipment-in-the-gulf/",
+   "title": "Carpet Transshipment in the Gulf: Who Owns Each Leg",
+   "meta_description": "A Gulf carpet order does not always sail direct. Where the hub stop happens, which leg of the move each party owns, and what to put in writing before booking.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/five-star-hotel-carpet-second-round/",
+   "url": "https://adafloorprojects.com/five-star-hotel-carpet-second-round/",
+   "title": "Five-Star Hotel Carpet: Specifying for the Second Round",
+   "meta_description": "Hotel records show the same building buying carpet again on a long cycle. What to fix in a specification now so a later top-up order still matches.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/",
+   "url": "https://adafloorprojects.com/",
+   "title": "Custom Hotel Carpet Manufacturer for Gulf Projects | ADA Floor",
+   "meta_description": "Custom hotel carpet for the Gulf: hand tufted, Axminster woven, carpet tiles. Samples checked on site, specs confirmed before weaving. Shenzhen-based.",
+   "h1": "Custom hotel carpet for projects — from spec clause to site handover",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/privacy-policy/",
+   "url": "https://adafloorprojects.com/privacy-policy/",
+   "title": "Privacy Policy | ADA Floor",
+   "meta_description": "What an enquiry puts on our own server in Singapore and in our mailbox, who may read it, what a freight forwarder receives, and how to ask for deletion.",
+   "h1": "Privacy Policy",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/",
+   "url": "https://adafloorprojects.com/applications/",
+   "title": "Hotel Carpet Applications: Lobby, Corridor, Mosque, Majlis",
+   "meta_description": "Carpet by hotel space: lobby, ballroom, guest room, corridor, mosque, majlis, office tiles. What fails in each area, and how the build is specified for it.",
+   "h1": "Applications",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/",
+   "url": "https://adafloorprojects.com/construction/",
+   "title": "Carpet Construction: Axminster, Hand Tufted, Compared",
+   "meta_description": "Five constructions ADA Floor produces — hand tufted, Axminster woven, machine tufted, printed, carpet tiles — and which part of a hotel each one suits.",
+   "h1": "Constructions",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/",
+   "url": "https://adafloorprojects.com/specifications/",
+   "title": "Carpet Specifications: Fire Rating, Tests, Delivery",
+   "meta_description": "What hotel carpet spec clauses actually mean: pile height, face weight, density, roll width, tolerance — and what we can document for each.",
+   "h1": "Hotel carpet specifications, translated into what we can actually make and document",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/",
+   "url": "https://adafloorprojects.com/markets/",
+   "title": "Carpet for Saudi, UAE, Qatar, Kuwait and Oman Projects",
+   "meta_description": "Where ADA Floor ships project carpet: Saudi Arabia, UAE, Qatar and Kuwait, quoted city by city — ports, inland legs, documents and approval cycles per market.",
+   "h1": "Markets",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/projects/",
+   "url": "https://adafloorprojects.com/projects/",
+   "title": "Hotel Project Records: 17 Five-Star Carpet Projects",
+   "meta_description": "Manufacturing records for seventeen five-star hotels: property, opening date, room count, and the carpet ADA Floor made, from our own project files.",
+   "h1": "Hotel Project Records",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/about/",
+   "url": "https://adafloorprojects.com/about/",
+   "title": "About ADA Floor — Custom Carpet Maker in Shenzhen",
+   "meta_description": "Who makes your carpet, where it is woven, how fibre and quality are decided. Registered entity and production site stated separately.",
+   "h1": "About ADA Floor — the brand, the registered entity, and the workshop behind a custom carpet",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/for-partners/",
+   "url": "https://adafloorprojects.com/for-partners/",
+   "title": "Work With ADA Floor — Specs, Samples, Distribution",
+   "meta_description": "Spec sheets for tender packs, sampling before production, sample packs sent to site, and distribution terms for flooring agents across the Gulf.",
+   "h1": "Work with ADA Floor — specification support, sampling, and partnership terms",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/contact/",
+   "url": "https://adafloorprojects.com/contact/",
+   "title": "Request a Hotel Carpet Quote | ADA Floor",
+   "meta_description": "Send drawings, room list, and pile spec for a custom hotel carpet quote. Spec sheets, samples, WhatsApp reply to Gulf projects.",
+   "h1": "Request a hotel carpet quote — what to send and what you get back",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/",
+   "url": "https://adafloorprojects.com/insights/",
+   "title": "Hotel Carpet Buying Notes: Price, Lead Time, Fire Ratings",
+   "meta_description": "Buying guides for custom hotel carpet: choosing by area, lead time breakdown, fire ratings explained, and wool versus synthetic for Gulf properties.",
+   "h1": "Hotel carpet buying guides, written from the production side",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-lobby-carpet/",
+   "title": "Hotel Lobby Carpet: Custom Axminster, Seams, Grit Wear",
+   "meta_description": "Custom hotel lobby carpet for Gulf properties. We build around grit abrasion and seam visibility, not a material list. Specs confirmed before weaving.",
+   "h1": "Hotel Lobby Carpet Built Around Grit and Seams",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/applications/ballroom-carpet/",
+   "title": "Ballroom Carpet for Hotels: Wide Rolls & Fire Rating",
+   "meta_description": "Custom ballroom carpet for hotels and banquet halls. Seamless width, fire standards, rig loading and changeover are handled before weaving starts.",
+   "h1": "Ballroom Carpet Planned Around Width, Fire and Rigging",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/guest-room-carpet/",
+   "title": "Hotel Guest Room Carpet: Colour Match & Quiet Floors",
+   "meta_description": "Custom hotel guest room carpet and carpet tiles for Gulf hotels. Batch colour control, underfoot noise and soiling addressed before weaving.",
+   "h1": "Guest Room Carpet Judged on Shade, Noise and Stains",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/applications/corridor-carpet/",
+   "title": "Hotel Corridor Carpet: Castor Wear, Edges, Tiles",
+   "meta_description": "Custom hotel corridor carpet for Gulf properties. Built for trolley loads, edge fraying and staged replacement with matching tiles.",
+   "h1": "Corridor Carpet Engineered for Trolleys, Edges and Replacement",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/applications/mosque-carpet/",
+   "title": "Mosque Carpet: Rolls, Mihrab Repeats, Qibla Alignment",
+   "meta_description": "Custom mosque carpet in axminster woven and hand-tufted construction. Mihrab repeats, qibla-direction seams, cut pile for bare feet.",
+   "h1": "Mosque Carpet Built Around Prayer Rows, Not Just a Floor",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/applications/office-carpet-tiles/",
+   "title": "Office Carpet Tiles: 50x50, Replacement Lots, Access Floors",
+   "meta_description": "Carpet tiles for offices and fit-outs: 50x50 modules, staggered replacement without shade bands, chair-castor and acoustic performance.",
+   "h1": "Office Carpet Tiles That Can Actually Be Replaced One at a Time",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/residential-majlis-carpet/",
+   "url": "https://adafloorprojects.com/applications/residential-majlis-carpet/",
+   "title": "Majlis Carpet: Wall-to-Wall, L-Shapes, Barefoot Comfort",
+   "meta_description": "Custom majlis carpet for Arabic seating rooms: wall-to-wall runs, L-shaped borders, bound edges, underfoot comfort, sand and cleaning.",
+   "h1": "Majlis Carpet Made for a Room With No Furniture in It",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/hand-tufted-carpet/",
+   "url": "https://adafloorprojects.com/construction/hand-tufted-carpet/",
+   "title": "Hand Tufted Carpet for Hotels | ADA Floor",
+   "meta_description": "Hotel hand tufted carpet made to your drawing: cut pile, carved relief, wool and viscose. Lobby, lift lobby and majlis work, shipped to the Gulf.",
+   "h1": "Hand tufted carpet — carved, sheared, and finished by hand from your project drawing",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/axminster-carpet/",
+   "url": "https://adafloorprojects.com/construction/axminster-carpet/",
+   "title": "Axminster Carpet: Patterns, Construction, Installation",
+   "meta_description": "Axminster carpet for hotels: how the weave is built, what patterns and colours it holds, roll widths, and installation on site. Custom woven to your spec.",
+   "h1": "Axminster carpet — woven patterned broadloom for hotel floors that have to line up",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/construction/tufted-vs-axminster/",
+   "title": "Tufted vs Axminster Carpet: Hotel Comparison",
+   "meta_description": "Hand tufted vs Axminster carpet: which construction fits your area, your pattern and your lead time. Confirmed capability and unverified items, split.",
+   "h1": "Tufted vs Axminster carpet: which construction fits your area and your schedule",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/specifications/fire-rating/",
+   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA Floor",
+   "meta_description": "EN 13501-1, ASTM E648, NFPA 701 and GB 8624: what each carpet fire test measures, when a project asks for it, and why one report cannot cover another.",
+   "h1": "Carpet fire rating for hotels: which standard your specifier is actually asking for",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/specifications/test-reports/",
+   "title": "Carpet Test Reports: What They Prove | ADA Floor",
+   "meta_description": "A third-party carpet test report covers one tested sample, not your whole order. What we ship with an order, what we never will, and why.",
+   "h1": "Carpet test reports: what one document actually proves, and what it does not",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/specifications/shipping-and-packaging/",
+   "title": "Carpet Export Packing, Containers & Incoterms | ADA Floor",
+   "meta_description": "How custom carpet is rolled, packed, and shipped to Gulf projects: roll vs tile packing, container loading, FOB/CIF/DDP risk split, and spare storage.",
+   "h1": "Carpet export packing: how your order leaves the works and what it looks like on arrival",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/",
+   "title": "Carpet Supplier Saudi Arabia | Custom Hotel & Mosque Carpet",
+   "meta_description": "Custom contract carpet for KSA projects: Axminster and hand-tufted builds, batch control, Jeddah/Dammam shipping, export documents, FOB/CIF/DDP.",
+   "h1": "Carpet Supplier for Saudi Arabia Projects: How We Actually Work Into the Kingdom",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/",
+   "title": "Carpet Supplier UAE | Office Tiles & Hotel Refurb Carpet",
+   "meta_description": "Custom carpet for UAE fit-outs: staged container supply, replacement tile lots, Jebel Ali shipping, export documents, FOB/CIF/DDP terms.",
+   "h1": "Carpet Supplier for the UAE: Tiles, Refurb Rolls, and Shipments That Arrive in Phases",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/qatar/",
+   "url": "https://adafloorprojects.com/markets/qatar/",
+   "title": "Carpet Supplier Qatar | Hotel Refurb & Mosque Carpet",
+   "meta_description": "Custom carpet for Qatari projects: refurb-cycle rolls, prayer-hall carpet, Hamad Port shipping, export documents, FOB/CIF terms, staged lots.",
+   "h1": "Carpet Supplier for Qatar: Refurb Cycles, Prayer Halls, and Project-by-Project Supply",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/hotel-carpet-selection-guide/",
+   "url": "https://adafloorprojects.com/insights/hotel-carpet-selection-guide/",
+   "title": "How to Choose Hotel Carpet, Area by Area | ADA Floor",
+   "meta_description": "Choose hotel carpet by failure mode: lobby, ballroom, guest room, corridor, mosque, office tiles and majlis. What to specify and which craft fits.",
+   "h1": "How to choose hotel carpet: pick the failure first, then the material",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/custom-carpet-lead-time/",
+   "url": "https://adafloorprojects.com/insights/custom-carpet-lead-time/",
+   "title": "Custom Carpet Lead Time: Where the Weeks Go | ADA Floor",
+   "meta_description": "A bespoke hotel carpet schedule, stage by stage: drawing sign-off, dye batching, sampling, weaving, carving, inspection, shipping. What lengthens each.",
+   "h1": "Custom carpet lead time: where the time actually goes",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/carpet-fire-ratings-explained/",
+   "url": "https://adafloorprojects.com/insights/carpet-fire-ratings-explained/",
+   "title": "Carpet Fire Ratings Explained: EN 13501-1 vs ASTM E648",
+   "meta_description": "What EN 13501-1, ASTM E648, NFPA 701 and GB 8624 each measure, when a Gulf project needs them, and why one report cannot substitute for another.",
+   "h1": "Carpet fire ratings explained: four standards that do not measure the same thing",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/wool-vs-synthetic-for-hotels/",
+   "url": "https://adafloorprojects.com/insights/wool-vs-synthetic-for-hotels/",
+   "title": "Wool vs Synthetic Hotel Carpet: Gulf Guide | ADA Floor",
+   "meta_description": "Wool, nylon and cellulosic piles compared for Gulf hotels: resilience, soiling in dusty AC air, cleanability, colourfastness and refurbishment cycles.",
+   "h1": "Wool versus synthetic carpet in hotels: which fibre survives the room it is in",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/",
+   "url": "https://adafloorprojects.com/ar/",
+   "title": "موكيت فندقي مفصّل لمشاريع الخليج | ADA Floor",
+   "meta_description": "موكيت فندقي (hotel carpet) مفصّل لمشاريع الخليج: أكسمنستر منسوج، وتحبيب يدوي، وبلاط أرضيات. عيّنات تُعتمد في الموقع ومواصفات تُثبّت قبل النسج.",
+   "h1": "موكيت فندقي مفصّل للمشاريع — من بند المواصفة إلى تسليم الموقع",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/",
+   "url": "https://adafloorprojects.com/ar/applications/",
+   "title": "الاستخدامات",
+   "meta_description": "موكيت لكل مساحة في الفندق: البهو، قاعة المناسبات، غرف النزلاء، الممرات، المساجد، المجالس، بلاط المكاتب — ما الذي يتلف في كل مساحة وكيف تُحدَّد طريقة بنائه.",
+   "h1": "الاستخدامات",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/",
+   "url": "https://adafloorprojects.com/ar/markets/",
+   "title": "الأسواق",
+   "meta_description": "إلى أين نشحن سجاد المشاريع: السعودية والإمارات وقطر والكويت، بعرض مدينة مدينة — الموانئ، الرحلات البرية، المستندات، ودورات الاعتماد في كل سوق.",
+   "h1": "الأسواق",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/hotel-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-carpet/",
+   "title": "موكيت فندقي للبهو والقاعة والغرف والممر | ADA Floor",
+   "meta_description": "موكيت فندقي (hotel carpet) وسجاد فنادق لأربع مساحات: البهو، القاعة، غرف النزلاء، الممرات. وصلات مخطّطة، لون بدفعة صباغة واحدة، ومواصفات تُثبّت قبل النسج.",
+   "h1": "موكيت فندقي (hotel carpet): أربع مساحات وأربعة أنواع من الفشل",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/mosque-carpet/",
+   "title": "موكيت مساجد: لفافات، تكرار المحراب، ومحاذاة القبلة | ADA Floor",
+   "meta_description": "موكيت مساجد (mosque carpet) حسب الطلب: تكرار محراب على محور القبلة، وبرة مقصوصة للمشي حافيًا، ضبط دفعة الصباغة، وتوريد بلفافات كبيرة.",
+   "h1": "موكيت مساجد (mosque carpet) مبني على صفوف الصلاة لا على الأرضية وحدها",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/ar/applications/office-carpet-tiles/",
+   "title": "بلاط موكيت 50×50 للمكاتب: سعر المتر والتركيب | ADA Floor",
+   "meta_description": "بلاط موكيت 50×50 للمكاتب: دفعة صباغة واحدة لكل مرحلة، واستبدال قطعة بلا فرق لوني، وكيف يُحسب سعر المتر، ومن يفرش البلاط في الموقع.",
+   "h1": "موكيت مكاتب (office carpet tiles) يمكن استبداله قطعة قطعة فعلًا",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/majlis-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/majlis-carpet/",
+   "title": "سجاد مجالس: من الجدار إلى الجدار، L وU، وحاف مغلف | ADA Floor",
+   "meta_description": "سجاد مجالس (majlis carpet) لغرف الجلوس العربية: شريط جلسة على طول الجدران، تقابل شكل L وU، حواف مغلفة، إدارة الرمل الناعم، وملمس مناسب للجلوس على الأرض.",
+   "h1": "سجاد مجالس (majlis carpet) لغرفة لا أثاث فيها",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/specifications/",
+   "url": "https://adafloorprojects.com/ar/specifications/",
+   "title": "مواصفات السجاد الفندقية: ما يعنيه كل بند فعلًا | ADA Floor",
+   "meta_description": "مواصفات السجاد (carpet specifications) بندًا ببند: ارتفاع الوبرة، وزن الوجه، الكثافة، عرض اللفافة، التفاوت — وما نستطيع توثيقه لكل بند فعلاً.",
+   "h1": "مواصفات السجاد (carpet specifications) مترجمة إلى ما نستطيع صنعه وتوثيقه فعلًا",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/",
+   "title": "موكيت فنادق السعودية: توريد ومواصفات ومستندات | ADA Floor",
+   "meta_description": "موكيت فنادق السعودية وسجاد مساجد للمشاريع في المملكة: دفعة صباغة واحدة لكل مرحلة، ميناء جدة أو الدمام، مستندات التصدير، وشروط FOB وCIF وDDP.",
+   "h1": "موكيت فنادق السعودية (hotel carpet for Saudi Arabia): كيف نورد فعليًا إلى المشاريع",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/",
+   "title": "موكيت مكاتب الإمارات: بلاط 50×50 وتوريد على مراحل | ADA Floor",
+   "meta_description": "موكيت مكاتب الإمارات وبلاط موكيت للتشطيبات: دفعة صباغة واحدة، توريد مجدول عبر ميناء جبل علي، قطع احتياطية لكل طابق، ومستندات تصدير وشروط FOB وCIF وDDP.",
+   "h1": "موكيت مكاتب الإمارات (office carpet tiles, UAE): بلاط، لفّافات تجديد، وشحن يصل على دفعات",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/qatar/",
+   "url": "https://adafloorprojects.com/ar/markets/qatar/",
+   "title": "موكيت فنادق قطر: دور تجديد، مساجد، وتوريد مشروع بمشروع | ADA Floor",
+   "meta_description": "موكيت فنادق قطر (hotel carpet Qatar) وسجاد مساجد للمشاريع القطرية: توريد على مراحل الإغلاق، ميناء حمد، مستندات تصدير، وشروط FOB وCIF.",
+   "h1": "موكيت فنادق قطر (hotel carpet for Qatar): دور تجديد، صلات صلاة، وتوريد مشروعًا بمشروع",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/contact/",
+   "url": "https://adafloorprojects.com/ar/contact/",
+   "title": "اطلب عرض سعر موكيت فندقي | ADA Floor",
+   "meta_description": "أرسل الرسومات وقائمة الغرف وواصفة الوبرة للحصول على عرض سعر موكيت فندقي مفصّل. نرد بالعربية أو الإنجليزية، وعيّنات مادية لمشاريع الخليج.",
+   "h1": "اطلب عرض سعر موكيت فندقي (hotel carpet quote): ماذا ترسل وماذا يصلك",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/specifications/tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/ar/specifications/tufted-vs-axminster/",
+   "title": "الفرق بين الموكيت المدقوق والمنسوج للفنادق | ADA Floor",
+   "meta_description": "أيّ البنيين يليق بمساحة فندقكم: المدقوق يدويًا أم المنسوج أكسمنستر؟ مقارنة بلا أرقام غير موثّقة: حرية النقشة، ثبات التكرار، سرعة العينة، وحدود كلٍّ منهما.",
+   "h1": "الفرق بين الموكيت المدقوق والمنسوج: أيّ بناء يليق بكل مساحة في مشروعكم",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/hotel-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-carpet/",
+   "title": "Custom Hotel Carpet Supplier for Gulf Projects | ADA Floor",
+   "meta_description": "Custom hotel carpet specified zone by zone - lobby, ballroom, guest room, corridor - with matched dye batch, thickness and fire standard. Made to your drawing.",
+   "h1": "Hotel Carpet Made as a Project, Not a Catalogue Roll",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/custom-carpet-price-factors/",
+   "url": "https://adafloorprojects.com/insights/custom-carpet-price-factors/",
+   "title": "Custom Carpet Price: What Moves the Number | ADA Floor",
+   "meta_description": "No price list, and the reason: cost is set by construction, fibre and face weight, colour count, layout, testing and Incoterm. What to send for a figure.",
+   "h1": "Why Two Identical-Looking Custom Carpets Cost Different Amounts",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/kuwait/",
+   "url": "https://adafloorprojects.com/markets/kuwait/",
+   "title": "Carpet Supplier Kuwait: Hotel, Mosque, Diwaniya | ADA Floor",
+   "meta_description": "Made-to-order carpet into Kuwait: hotel zones, mosque and majlis fields, EN 13501-1 or ASTM E648 clauses, Shuwaikh shipping, FOB/CIF/DDP, Arabic documentation.",
+   "h1": "Custom Carpet Into Kuwait: Kuwait City, Salmiya and Hawalli Projects",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/",
+   "url": "https://adafloorprojects.com/ar/projects/",
+   "title": "سجلات مشاريع موكيت فندقي لـ١٧ فندق خمسة نجوم",
+   "meta_description": "سبعة عشر سجلاً لمشاريع فنادق نفّذت ADA Floor السجاد فيها: الفندق والمدينة وعدد الغرف ونطاق العمل، مستمدة من ملفات الإنتاج والشحن لدينا.",
+   "h1": "سجلات مشاريع فندقية",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-lobby-carpet/",
+   "title": "سجاد مداخل الفنادق | موكيت البهو",
+   "meta_description": "سجاد بهو الفنادق المفصّل على الطلب: كيف يتصرف الرمل الداخل، وأين تُوضع الوصلة، وأي وبرة تُسهّل التنظيف — وما لا نستطيع ادعاءه.",
+   "h1": "موكيت بهو الفندق (hotel lobby carpet): الرمل الظاهر والوصلة الواضحة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/ballroom-carpet/",
+   "title": "موكيت قاعة المناسبات: العرض والحريق والتحميل | ADA Floor",
+   "meta_description": "سجاد قاعات المناسبات والفنادق: قرار عرض اللفة ومواضع الوصلات، توقيت وثائق الحريق، ومقاومة التحميل الثابت من المنصات والكراسي.",
+   "h1": "موكيت قاعة المناسبات (ballroom carpet): العرض، الحريق، والتحميل",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/guest-room-carpet/",
+   "title": "موكيت غرف النزلاء: اللون والصمت والبقع | ADA Floor",
+   "meta_description": "سجاد غرف الفنادق: ضبط لون ثمانين غرفة على دفعة واحدة، اختيار عرض اللفة بمقاس الغرفة، وما لا نستطيع الادعاء به حول الصوت والبقع.",
+   "h1": "موكيت غرف النزلاء (hotel guest room carpet): اللون، الصمت، والبقع",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/corridor-carpet/",
+   "title": "موكيت ممرات الفندق: العربات والحواف والاستبدال | ADA Floor",
+   "meta_description": "سجاد ممرات الفنادق: أثر عجلات الخدمة، تفتّت الحواف، واستبدال جزء متضرر بدون فرق لون — بمواصفات تُحسم قبل الإنتاج.",
+   "h1": "موكيت ممرات الفندق (corridor carpet): العربات، الحواف، والاستبدال",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/ar/specifications/fire-rating/",
+   "title": "تصنيف مقاومة الحريق للسجاد الفندقي: أي معيار يُطلب فعلًا",
+   "meta_description": "بنية EN 13501-1 وASTM E648 وNFPA 701 وGB 8624: ما يقيسه كل اختبار، وكيف تُكتب نتيجته، ولماذا لا يغني تقرير عن آخر — وما لا ندّعيه عن درجات السجاد.",
+   "h1": "تصنيف مقاومة الحريق للسجاد الفندقي: المعيار الذي تطلبه جهتك، لا الدرجة التي تتمناها",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/ar/specifications/test-reports/",
+   "title": "تقارير اختبار السجاد: ما تثبته وما لا تثبته | ADA Floor",
+   "meta_description": "ست حدود في كل تقرير طرف ثالث، جدول لما نملكه فعلًا، وما يسافر مع الشحنة من وثائق — ولماذا نكتب الفجوة صراحة بدل حذفها.",
+   "h1": "تقارير اختبار السجاد: ما تثبته الورقة فعلًا وما لا تثبته",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/ar/specifications/shipping-and-packaging/",
+   "title": "تعبئة السجاد وشحنه للتصدير: الحاويات والبنود والوثائق",
+   "meta_description": "كيف تُعبّأ اللفائف والبلاط، ما ينقله FOB وCIF وDAP من مخاطر، لماذا تُكتب التواريخ نسبة إلى الإبحار، وما يسافر مع الشحنة من أوراق.",
+   "h1": "تعبئة السجاد للتصدير وشحنه: كيف يخرج الطلب من المصنع وكيف يبدو عند الوصول",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/kuwait/",
+   "url": "https://adafloorprojects.com/ar/markets/kuwait/",
+   "title": "موكيت فنادق الكويت: موكيت فندقي مفصّل للبهو والمجلس والمسجد",
+   "meta_description": "توريد موكيت فندقي مفصّل على الطلب إلى الكويت: مناطق الضيافة، المجالس والديوانيات، اتجاه الوبرة مقابل الرمل، الشحن والوثائق — وما لا ندّعيه.",
+   "h1": "موكيت فنادق الكويت: مدينة الكويت، السالمية، وحولي",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
+   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight",
+   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, refit windows, SABER and SBC 801 context. Made to order; no retail rolls.",
+   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
+   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah",
+   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing, batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install.",
+   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
+   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals, fire basis. FOB/CIF, no local install.",
+   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
+   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls",
+   "meta_description": "Dubai project carpet and carpet tiles made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code context. No Dubai stock or fitting.",
+   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
+   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
+   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code context, phased resort refits. No stock, showroom or fitting claims.",
+   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/jeddah/",
+   "title": "موكيت فنادق جدة: توريد مفصَّل عبر ميناء البحر الأحمر",
+   "meta_description": "موكيت جدة للمشاريع الفندقية: تجديد الواجهة البحرية وضبط دفعة الصباغة، ميناء جدة الإسلامي، مستندات SABER وSBC 801، شروط FOB/CIF. لا مستودع ولا تركيب في جدة.",
+   "h1": "موكيت جدة: مفصَّل على رسمة مشروعك ويصل عبر ميناء البحر الأحمر",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/riyadh/",
+   "title": "موكيت الرياض للمشاريع: اعتمادات مركزية ونقل داخلي | ADA Floor",
+   "meta_description": "موكيت الرياض عند الطلب: ملفات اعتماد الاستشاري، النقل البري من الدمام أو جدة، نوافذ تجديد ضيّقة، SABER وSBC 801. لا مبيع بالمتر ولا تركيب في الرياض.",
+   "h1": "موكيت الرياض: اعتمادات مركزية ومسافة داخلية ونوافذ تجديد ضيّقة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/dammam/",
+   "title": "موكيت الدمام والمنطقة الشرقية: توريد مشاريع للشركات",
+   "meta_description": "سجاد مفصَّل للدمام والخبر والظهران: دفعة صباغة لعدة مبانٍ، ميناء الملك عبدالعزيز، غبار الإنشاء، SABER وSBC 801. لا مخزون ولا تركيب في المنطقة الشرقية.",
+   "h1": "موكيت الدمام والمنطقة الشرقية: جداول شركات ومسافة ميناء أقصر",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/meeting-room-carpet/",
+   "title": "Meeting Room and Boardroom Carpet: Castors and Borders",
+   "meta_description": "Custom meeting-room and boardroom carpet: inset borders woven into the piece, dense low pile for task chairs, dye-lot matched to the corridor it opens onto.",
+   "h1": "Meeting Room Carpet Where the Border, the Castors and the Colour Match Are Decided Before Weaving",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/es/",
+   "url": "https://adafloorprojects.com/es/",
+   "title": "Moqueta de hotel a medida para proyectos del Golfo | ADA Floor",
+   "meta_description": "Moqueta de hotel a medida para el Golfo: tufting a mano, urdimbre Axminster, losetas. Muestras revisadas en obra antes de tejer. Desde Shenzhen.",
+   "h1": "Moqueta de hotel a medida para proyectos — desde la cláusula de especificación hasta la entrega en obra",
+   "lang": "es",
+   "is_project_page": false
+  },
+  {
+   "path": "/fr/",
+   "url": "https://adafloorprojects.com/fr/",
+   "title": "Moquette d'hôtel sur mesure pour projets du Golfe | ADA Floor",
+   "meta_description": "Moquette d’hôtel sur mesure pour le Golfe : tufté main, tissé Axminster, dalles. Échantillons validés sur site avant tissage. Basés à Shenzhen.",
+   "h1": "Moquette d'hôtel sur mesure pour vos projets — de la clause du cahier des charges à la remise en site",
+   "lang": "fr",
+   "is_project_page": false
+  },
+  {
+   "path": "/it/",
+   "url": "https://adafloorprojects.com/it/",
+   "title": "Moquette per hotel su misura per progetti del Golfo | ADA Floor",
+   "meta_description": "Moquette alberghiera su misura per il Golfo: tufted a mano, tessuto Axminster, piastrelle. Campioni verificati prima della tessitura. Da Shenzhen.",
+   "h1": "Moquette alberghiera su misura per i progetti — dalla clausola di capitolato alla consegna in cantiere",
+   "lang": "it",
+   "is_project_page": false
+  },
+  {
+   "path": "/de/",
+   "url": "https://adafloorprojects.com/de/",
+   "title": "Massanfertigte Hotelteppiche für Projekte am Golf | ADA Floor",
+   "meta_description": "Hotelteppiche nach Maß für den Golf: Hand-Tufting, Axminster-Gewebe, Teppichfliesen. Muster vor Ort geprüft, Specification vor dem Weben.",
+   "h1": "Hotelteppiche nach Maß für Projekte — von der Specification-Klausel bis zur Übergabe auf der Baustelle",
+   "lang": "de",
+   "is_project_page": false
+  },
+  {
+   "path": "/pt/",
+   "url": "https://adafloorprojects.com/pt/",
+   "title": "Carpete de hotel sob medida para projetos do Golfo | ADA Floor",
+   "meta_description": "Carpete de hotel sob medida para o Golfo: tufting à mão, urdimento Axminster, placas. Amostras conferidas na obra antes da tecelagem. Em Shenzhen.",
+   "h1": "Carpete de hotel sob medida para projetos — da cláusula de especificação à entrega em obra",
+   "lang": "pt",
+   "is_project_page": false
+  },
+  {
+   "path": "/ms/",
+   "url": "https://adafloorprojects.com/ms/",
+   "title": "Permaidani hotel tempahan khas untuk projek Teluk | ADA Floor",
+   "meta_description": "Permaidani hotel tempahan khas untuk Teluk: tufting tangan, tenunan Axminster, jubin permaidani. Sampel diperiksa sebelum menenun. Berpusat di Shenzhen.",
+   "h1": "Permaidani hotel tempahan khas untuk projek — dari klausa spesifikasi hingga penyerahan tapak",
+   "lang": "ms",
+   "is_project_page": false
+  },
+  {
+   "path": "/ja/",
+   "url": "https://adafloorprojects.com/ja/",
+   "title": "湾岸プロジェクト向けオーダーメイドのホテルカーペット | ADA Floor",
+   "meta_description": "湾岸向けのオーダーホテルカーペット：ハンドタフティング、アクミンスター織り、カーペットタイル。現場で現物確認、織る前に仕様確定。深圳拠点。",
+   "h1": "プロジェクトのためのオーダーホテルカーペット — 仕様条項から現場引渡しまで",
+   "lang": "ja",
+   "is_project_page": false
+  },
+  {
+   "path": "/ko/",
+   "url": "https://adafloorprojects.com/ko/",
+   "title": "걸프 프로젝트용 맞춤 호텔 카펫 | ADA Floor",
+   "meta_description": "걸프 지역을 위한 커스텀 호텔 카펫: 핸드 터프팅, 액스터민터직, 카펫 타일. 현장에서 실물 확인, 직조 전 규격 확정. 선전 기반.",
+   "h1": "프로젝트를 위한 커스텀 호텔 카펫 — 규격 항목에서 현장 인도까지",
+   "lang": "ko",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/",
+   "url": "https://adafloorprojects.com/zh-hans/",
+   "title": "海湾项目定制酒店地毯：手工簇绒与阿克明斯特 | ADA Floor",
+   "meta_description": "面向海湾市场的定制酒店地毯：手工簇绒、阿克明斯特机织、方块毯。样块到现场确认，织造前规格签字。总部位于深圳。",
+   "h1": "面向项目的定制酒店地毯——从规格条款到现场移交",
+   "lang": "zh-hans",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hant/",
+   "url": "https://adafloorprojects.com/zh-hant/",
+   "title": "海灣專案客製酒店地毯：手工簇絨與阿克明斯特 | ADA Floor",
+   "meta_description": "供海灣市場的客製飯店地毯：手工簇絨、阿克明斯特機織、方塊地毯。樣塊到現場確認，織造前規格簽認。總部在深圳。",
+   "h1": "供專案使用的客製飯店地毯——從規格條款到現場移交",
+   "lang": "zh-hant",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/dubai/",
+   "title": "مورّد سجاد في دبي: حسب الطلب مقابل المخزون | ADA Floor",
+   "meta_description": "سجاد دبي وبلاط السجاد للمكاتب مفصّل حسب الطلب: نقشكم، ومطابقة اللون، وعرض اللفافة، وتحكّم الدفعة عبر المراحل، وسياق لائحة الحريق الإماراتية ونظام المطابقة. ولا مخزون ولا تركيب.",
+   "h1": "مورّد سجاد في دبي: التفصيل حسب الطلب مقابل لفافات المخزون",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/abu-dhabi/",
+   "title": "سجاد مشاريع أبوظبي: توريد يقوده ملف الوثائق | ADA Floor",
+   "meta_description": "سجاد أبوظبي مفصّل حسب الطلب: ملفات تقديم المواد، وسياق Estidama ووثائق الحريق، وتجديد منتجعات على مراحل. لا مخزون، ولا صالة عرض، ولا تركيب، ولا ادعاء تصنيف.",
+   "h1": "سجاد مشاريع أبوظبي: شراء يقوده ملف الوثائق",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/about/",
+   "url": "https://adafloorprojects.com/ar/about/",
+   "title": "عن ADA Floor: الكيان المسجَّل والورشة",
+   "meta_description": "من نحن: الكيان المسجَّل ورمز الائتمان، وعنوان التسجيل مقابل موقع الإنتاج، والمراحل الست، ومعايير اختيار الألياف، والفحوص، وما لا ننشره لعدم وجود مصدر.",
+   "h1": "عن ADA Floor — العلامة، والكيان المسجَّل، والورشة خلف السجاد المخصَّص",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/construction/",
+   "url": "https://adafloorprojects.com/ar/construction/",
+   "title": "طرق بناء السجاد: التحبيب مقابل النسج | ADA Floor",
+   "meta_description": "التحبيب اليدوي، والتحبيب الآلي، ونسج أكسمنستر، والعقد اليدوي، والبلاطات: متى يناسب كلٌّ منها البهو والممر وغرفة النزلاء. الأعراض وحدود الطلب غير منشورة.",
+   "h1": "طرق بناء السجاد",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/meeting-room-carpet/",
+   "title": "سجاد قاعات الاجتماعات والمجالس الإدارية | ADA Floor",
+   "meta_description": "سجاد قاعة الاجتماعات حسب الطلب: دفعة صباغة واحدة مع الممر والردهبة، وبر أكثف وأقصر تحت العجلات. لا تصنيف حريق ولا رقم صوتي قبل التقرير.",
+   "h1": "سجاد قاعات الاجتماعات: الإطار وعجلات الكراسي ومطابقة اللون تُحسم قبل النسج",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/",
+   "url": "https://adafloorprojects.com/ar/insights/",
+   "title": "أدلة شراء السجاد الفندقي: مدة التنفيذ وتصنيفات الحريق",
+   "meta_description": "أدلة مختصرة عن مدة التنفيذ وتصنيفات الحريق وطرائق البناء، مع بيان الأدلة التي لم تُترجم بعد إلى العربية وما لا ننشره لعدم وجود مصدر.",
+   "h1": "أدلة شراء السجاد الفندقي، مكتوبة من جهة الإنتاج لا من جهة المخزون",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/carpet-fire-ratings-explained/",
+   "url": "https://adafloorprojects.com/ar/insights/carpet-fire-ratings-explained/",
+   "title": "تصنيفات حريق السجاد: أربعة معايير لا تقيس الشيء نفسه",
+   "meta_description": "ما الذي تقيسه كل وثيقة أداء تجاه الحريق، وبأي وحدة تُبلَغ، ومتى تُطلب، وهل يقوم تقرير مقام آخر. لا تصنيفات لنا: كل ما لا مصدر له يبقى فراغًا موضَّحًا.",
+   "h1": "تصنيفات الحريق في السجاد: أربعة معايير لا تقيس الشيء نفسه",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/custom-carpet-lead-time/",
+   "url": "https://adafloorprojects.com/ar/insights/custom-carpet-lead-time/",
+   "title": "مدة تنفيذ السجاد المخصَّص: المراحل السبع وأين يضيع الوقت",
+   "meta_description": "المراحل السبع من تثبيت المخطط حتى التسليم في الموقع: أيها يتزامن، ومن يتحكّم بكل مرحلة، وأبرز أسباب الانزلاق. المدد فراغات موضَّحة حتى تتوفر سجلات الإنتاج.",
+   "h1": "مدة تنفيذ السجاد المخصَّص: أين تذهب الأيام فعلًا",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/how-to-read-a-carpet-spec-sheet/",
+   "url": "https://adafloorprojects.com/ar/insights/how-to-read-a-carpet-spec-sheet/",
+   "title": "قراءة ورقة مواصفات السجاد الفندقي: ثلاثة عشر بندًا | ADA Floor",
+   "meta_description": "ارتفاع الوبر، وزن الوجه، الكثافة، مقياس الإبر، التكرار، التفاوت وثبات الضوء: ما يتحكّم فيه كل بند، وكيف تُلفَّق الصياغة بدل الرقم، والسؤال الذي يسدّ الفجوة.",
+   "h1": "كيف تُقرأ ورقة مواصفات السجاد الفندقي، بندًا بندًا",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/how-to-send-us-a-drawing/",
+   "url": "https://adafloorprojects.com/ar/insights/how-to-send-us-a-drawing/",
+   "title": "إرسال المخطط إلى ADA Floor: الملفات، والبيانات، والسرية",
+   "meta_description": "الملفات المقبولة، وما يجب كتابته على كل مرفق، وما يعود إليك مقابلها (توصية بناء، خطة قصّ ووصلات، مسودة مواصفة)، وكيف تُعالَج موادك السرّية.",
+   "h1": "كيف ترسل إلينا المخطط، وما الذي يعود إليك",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/construction/hand-tufted-carpet/",
+   "url": "https://adafloorprojects.com/ar/construction/hand-tufted-carpet/",
+   "title": "السجاد المحبَّر يدويًا للفنادق: متى يناسب | ADA Floor",
+   "meta_description": "ما الذي يجيده السجاد المحبَّر يدويًا ولأيّة مساحات: قطع حرّة الشكل، وأعمال بارزة، وعيّنات سريعة — وحدوده المدونة أيضاً.",
+   "h1": "السجاد المحبّر يدويًا — منحوت ومقصوص ومُنهى يدويًا من رسم مشروعكم",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/construction/axminster-carpet/",
+   "url": "https://adafloorprojects.com/ar/construction/axminster-carpet/",
+   "title": "سجاد الأكسمنستر: الزخرفة والبناء والتركيب | ADA Floor",
+   "meta_description": "سجاد أكسمنستر المنسوج للامتدادات الطويلة المتكرّرة: البناء، والتكرار، والأسئلة التركيبية — والقيم غير المؤكدة تبقى غير منشورة.",
+   "h1": "سجاد الأكسمنستر — منسوج منقوش بعرض كامل لأرضيات يجب أن تصطفّ",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/hotel-carpet-selection-guide/",
+   "url": "https://adafloorprojects.com/ar/insights/hotel-carpet-selection-guide/",
+   "title": "كيف تختار سجاد الفندق مساحةً بمساحة | ADA Floor",
+   "meta_description": "دليل اختيار سجاد الفندق مساحةً بمساحة: البهو، وقاعة المناسبات، والغرف، والممرات، والمسجد، والمكتب، والمجلس — بحسب عطل كلّ مساحة.",
+   "h1": "كيف تختار سجاد الفندق: حدّد العطل أولًا ثم المادة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/wool-vs-synthetic-for-hotels/",
+   "url": "https://adafloorprojects.com/ar/insights/wool-vs-synthetic-for-hotels/",
+   "title": "الصوف مقابل الألياف الاصطناعية في سجاد الفنادق | ADA Floor",
+   "meta_description": "الصوف مقابل الألياف الاصطناعية في غرف الفنادق الخليجية: التكييف طوال العام، والرمل المجرَّف، والجلوس حفاة، والتجديد طابقاً بطابق.",
+   "h1": "الصوف مقابل الألياف الاصطناعية في الفنادق: أي ألياف تصمد في الغرفة التي هي فيها",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/insights/custom-carpet-price-factors/",
+   "url": "https://adafloorprojects.com/ar/insights/custom-carpet-price-factors/",
+   "title": "سعر السجاد المخصَّص: ما الذي يحرّك الرقم | ADA Floor",
+   "meta_description": "لماذا يختلف سعر سجادَين مخصَّصَين يبدوان متشابهين: البناء، والليف، وكثافة الوجه، والزخرفة، والكمية، ومتطلبات مقاومة الحريق.",
+   "h1": "لماذا يختلف سعر سجادتين مخصّصتين تبدوان متشابهتين",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/for-partners/",
+   "url": "https://adafloorprojects.com/ar/for-partners/",
+   "title": "العمل مع ADA Floor: المواصفات والعينات والتوزيع",
+   "meta_description": "كيف يعمل الاستوديو والمقاول والوكيل والمالك مع ADA Floor: ما الذي يستلمه كل طرف قبل الطلب، وما الذي لا نعلنه.",
+   "h1": "العمل مع «إيه دي إيه فلور» — دعم المواصفات، والعينات، وشروط الشراكة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/carpet-underlay/",
+   "url": "https://adafloorprojects.com/ar/carpet-underlay/",
+   "title": "طبقة الحشو تحت السجاد: كيف تغيّر الأرضية | ADA Floor",
+   "meta_description": "حشو السجاد يغيّر الإحساس والعمر والصوت: أنواع اللبادة، ومتى تختار كل نوع، وما لا يصلحه الحشو مهما كان جيداً.",
+   "h1": "طبقة الحشو تحت السجاد، ولماذا تغيّر الأرضية أكثر مما تفعله ورقة المواصفة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/dye-lots-and-colour-matching/",
+   "url": "https://adafloorprojects.com/ar/dye-lots-and-colour-matching/",
+   "title": "دفعات الصباغ ومطابقة لون السجاد | ADA Floor",
+   "meta_description": "دفعات الصباغ ومطابقة اللون: الفرق بين درجة لون وثوب، والوفر اللوني تحت ضوء مختلف، وما يجب سؤال المورّد عنه قبل الاعتماد.",
+   "h1": "دفعات الصباغ وتغيّر الدرجة اللونية: لماذا يبدو اللون نفسه مرّتين مختلفتين",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/curved-and-angled-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/curved-and-angled-room-carpet/",
+   "title": "تفريش الغرف المنحنية والزوايا غير المستقيمة | ADA Floor",
+   "meta_description": "تفريش الغرف التي ليست مستطيلة: أين تقع الوصلات، واتجاه الوبرة، وقواعد الأعمدة، وتخطيط مجالس L وU والانتقالات.",
+   "h1": "تفريش الغرف التي ليست مستطيلة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/ada-floor-site-for-gulf-projects/",
+   "url": "https://adafloorprojects.com/ar/ada-floor-site-for-gulf-projects/",
+   "title": "نطاق هذا الموقع: ما نغطّيه وحدود الخدمة | ADA Floor",
+   "meta_description": "بيان نطاق لهذا الموقع: من نحن بما يمكن توثيقه، وما تغطّيه الصفحات، وحدود الخدمة، وكيف يبدأ الاستفسار فعلياً.",
+   "h1": "ما الذي تغطّيه هذا الموقع",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/banyan-tree-nanjing/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-nanjing/",
+   "title": "Banyan Tree Nanjing Garden Expo: سجاد ظلّ الخيزران | ADA Floor",
+   "meta_description": "منتجع في وادي محجر حجري مستنفَد في تانغشان: لغة ظلّ الخيزران، وسجادة أمّ للبهو، وسلسلة غرف نزلاء بمقاسات محددة.",
+   "h1": "سجل مشروع Banyan Tree Nanjing Garden Expo: ظلّ الخيزران",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/banyan-tree-yangshuo/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-yangshuo/",
+   "title": "Banyan Tree Yangshuo: سجاد داخل لوحة مشهدية | ADA Floor",
+   "meta_description": "منتجع على نهر لي في يانغشوو: أرضية منحسِرة بلون البيج والرمادي والأخضر الحبري، وقطع بمقاسات تصل إلى 5,000 × 2,000 مم.",
+   "h1": "سجل مشروع Banyan Tree Yangshuo: داخل لوحة مشهدية",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/doubletree-wuxi/",
+   "url": "https://adafloorprojects.com/ar/projects/doubletree-wuxi/",
+   "title": "DoubleTree by Hilton Wuxi: زخرفة واحدة بثلاثة مقاييس",
+   "meta_description": "فندق من 412 غرفة في وتشي: موضوع الجنكة بمنحنى ثلاث مقاييس — البهو، والممرات، وشريط نهاية السرير — بلون بنفسجي وزيتوني.",
+   "h1": "سجل مشروع DoubleTree by Hilton Hotel Wuxi: زخرفة واحدة بثلاثة مقاييس",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/fairmont-peace-hotel-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/fairmont-peace-hotel-shanghai/",
+   "title": "Fairmont Peace Hotel Shanghai: نسيج على مقاس 1929 | ADA Floor",
+   "meta_description": "مبنى تراثي مكتمل عام 1929 على واجهة شنغهاي النهرية: زخرفة السوسن بثلاثة ألوان، و984,4 م² منسوجة على أنوال أكسمنستر بعرض أربعة أمتار.",
+   "h1": "سجل مشروع Fairmont Peace Hotel Shanghai: نسيجٌ على مقاس 1929",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/four-seasons-guangzhou/",
+   "url": "https://adafloorprojects.com/ar/projects/four-seasons-guangzhou/",
+   "title": "Four Seasons Hotel Guangzhou: سجاد لأعلى ثلاثين طابقاً",
+   "meta_description": "فندق في أعلى ثلاثين طابقاً من مركز قوانغتشو المالي: بهو رواقه الزجاجي بارتفاع ثلاثين متراً، وسكينة تحت القدمين، وشريط جنكة في الممرات.",
+   "h1": "سجل مشروع Four Seasons Hotel Guangzhou: سجاد لأعلى ثلاثين طابقاً",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/four-seasons-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/four-seasons-shanghai/",
+   "title": "Four Seasons Hotel Shanghai: سجاد ماصّ للصوت | ADA Floor",
+   "meta_description": "أول فور سيزونز في الصين الكبرى: رواق مفتوح بأسطح صلبة، فحُدِّد السجاد كطبقة صوتية أولاً، وبُني اللون على الخشب الداكن والذهبي الدافئ.",
+   "h1": "سجل مشروع Four Seasons Hotel Shanghai: الماصّ الصوتي",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/hilton-garden-inn-hengqin/",
+   "url": "https://adafloorprojects.com/ar/projects/hilton-garden-inn-hengqin/",
+   "title": "Hilton Garden Inn Zhuhai Hengqin: مساحة مشتركة وأرضية دافئة",
+   "meta_description": "فندق من 158 غرفة مصمم حول رواق عمل مشترك: أرضية صوتية محايدة، وقاعة احتفال بلا أعمدة بمساحة 554 م²، وغرف بوجه منقّط.",
+   "h1": "سجل مشروع Hilton Garden Inn Zhuhai Hengqin: مساحة مشتركة وأرضية دافئة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/intercontinental-qinhuangdao/",
+   "url": "https://adafloorprojects.com/ar/projects/intercontinental-qinhuangdao/",
+   "title": "InterContinental Qinhuangdao: لوحة ساحلية تحت القدمين",
+   "meta_description": "منتجع جديد على بحر بوهاي بـ288 غرفة مطلة على البحر: لوحة زرقاء رمادية مموضة، ووبرة كثيفة قصيرة تواجه رمل الساحل.",
+   "h1": "سجل مشروع InterContinental Qinhuangdao, Vignette Collection: لوحة ساحلية تحت القدمين",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/marriott-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/ar/projects/marriott-shanghai-pudong/",
+   "title": "Shanghai Marriott Hotel Pudong East: أرضيات ساكنة | ADA Floor",
+   "meta_description": "فندق أعمال وشقق مخدومة في جينتشياو: نقشة منظّمة غائرة في الممرات، وبناء صوتي مختلف لكل من قاعات الطعام وقاعات الاجتماعات.",
+   "h1": "سجل مشروع Shanghai Marriott Hotel Pudong East: معلم أعمال وأرضيات ساكنة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/ritz-carlton-hong-kong/",
+   "url": "https://adafloorprojects.com/ar/projects/ritz-carlton-hong-kong/",
+   "title": "The Ritz-Carlton Hong Kong: الدور تحت القدمين | ADA Floor",
+   "meta_description": "فندق في الطوابق 102–118 من مركز التجارة الدولي: أرضيات ساكنة منخفضة التباين، وشريط هندسي في الممرات، وقطع تُحدَّد بمقاس المصعد.",
+   "h1": "سجل مشروع The Ritz-Carlton, Hong Kong: الدور تحت القدمين",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/ritz-carlton-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/ar/projects/ritz-carlton-shanghai-pudong/",
+   "title": "The Ritz-Carlton Shanghai Pudong: سجاد الطابق الخامس",
+   "meta_description": "فندق في أعلى ثمانية عشر طابقاً من مركز شنغهاي المالي: آرت ديكو ثلاثينيات، وأرضية داكنة هندسية، وشريط ممر يحاذي إيقاع الأبواب.",
+   "h1": "سجل مشروع The Ritz-Carlton Shanghai, Pudong: الارتفاع الخامس",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/rosewood-guangzhou/",
+   "url": "https://adafloorprojects.com/ar/projects/rosewood-guangzhou/",
+   "title": "Rosewood Guangzhou: سجاد تحت سرير الزهور | ADA Floor",
+   "meta_description": "فندق لغته سكنية في الطوابق 95–108: درجات وردية بلمعان منخفض، ولون قُرِر مقابل عمل فني لا مقابل جدول تشطيبات.",
+   "h1": "سجل مشروع Rosewood Guangzhou: السجاد تحت سرير الزهور",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/royal-pacific-hong-kong/",
+   "url": "https://adafloorprojects.com/ar/projects/royal-pacific-hong-kong/",
+   "title": "The Royal Pacific Hotel & Towers: لهجتان في عقار واحد",
+   "meta_description": "عقار من 673 غرفة بجوار محطة العبارات في هونغ كونغ: لهجتان نقشتان لجناحَين، واتساق لوني عبر استبدال طابق بطابق والفندق يعمل.",
+   "h1": "سجل مشروع The Royal Pacific Hotel & Towers: لهجتان في عقار واحد",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/sheraton-huangyan/",
+   "url": "https://adafloorprojects.com/ar/projects/sheraton-huangyan/",
+   "title": "Sheraton Taizhou Huangyan: زخرفة واحدة باتجاهين | ADA Floor",
+   "meta_description": "فندق من 283 غرفة في تايتشوو تحت لغة شيراتون المجددة: نقش مدٍّ اتجاهي في الممرات، وغرف محايدة تبقى خلفية.",
+   "h1": "سجل مشروع Sheraton Taizhou Huangyan Hotel: زخرفة واحدة باتجاهين",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/w-shanghai-the-bund/",
+   "url": "https://adafloorprojects.com/ar/projects/w-shanghai-the-bund/",
+   "title": "W Shanghai - The Bund: سجاد القاعدة تحت المسرح | ADA Floor",
+   "meta_description": "فندق من 374 غرفة لغته لون جريء وأسطح معكوسة: الأرضية قاعدة للإحساس المسرحي، وتُختبَر رسمتها مقابل المرآة قبل النسج.",
+   "h1": "سجل مشروع W Shanghai – The Bund: القاعدة تحت المسرح",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/waldorf-astoria-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/waldorf-astoria-shanghai/",
+   "title": "Waldorf Astoria Shanghai on the Bund: برنامج KD-10039",
+   "meta_description": "مبنى نادي شنغهاي 1911 وبرج جديد: برنامج سجاد واحد بمقياسَين، وتثبيت بلا لاصق على الأسطح الأصلية.",
+   "h1": "سجل مشروع Waldorf Astoria Shanghai on the Bund: برنامج KD-10039",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/projects/banyan-tree-huangshan/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-huangshan/",
+   "title": "Banyan Tree Huangshan: سجاد الحبر على الأرض | ADA Floor",
+   "meta_description": "فندق على منحدر في عمارة هويزهو: أرضيات بيضاء بنغمات خشب وزخارف حبرية، ومرحتان تفصلهما أربع سنوات وجب أن تتطابقا.",
+   "h1": "سجل مشروع Banyan Tree Huangshan: حبرٌ على الأرض",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/before-a-carpet-container-clears-in-saudi-arabia/",
+   "url": "https://adafloorprojects.com/ar/before-a-carpet-container-clears-in-saudi-arabia/",
+   "title": "موكيت فندقي إلى السعودية: ما يُحسم قبل تحرك الحاوية | ADA Floor",
+   "meta_description": "خمسة أمور تُغلق قبل أن تتحرك شحنة الموكيت الفندقي إلى جدة أو الدمام: المستورد المسجَّل، والوثائق، ووسم المنشأ، والمنصّات، وإقرار فصح.",
+   "h1": "قبل أن تُخلَّص حاوية الموكيت في السعودية: خمسة أمور تُغلق في العقد لا عند البوابة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/faq/",
+   "url": "https://adafloorprojects.com/faq/",
+   "title": "Hotel Carpet FAQ — Answers Specifiers and Buyers Actually Ask",
+   "meta_description": "Answers specifiers and buyers ask before ordering hotel carpet: construction per space, backing, fire rating responsibility, minimums, samples, shipping.",
+   "h1": "Hotel Carpet Questions, Answered Before You Specify",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/hotel-carpet-installation-in-the-gulf/",
+   "url": "https://adafloorprojects.com/ar/hotel-carpet-installation-in-the-gulf/",
+   "title": "تركيب الموكيت الفندقي في الخليج: مَن يفرش أرضيتكم | ADA Floor",
+   "meta_description": "لا نُنفّذ التركيب في الخليج. ما الذي تحمله ورقة التسليم، وحالة البلاطة، ومَن يملك تحريك خطّ الوصل، وما يختلف في مجلسٍ وقاعة صلاة.",
+   "h1": "مَن يفرش الموكيت الفندقي في مشاريع الخليج، وما الذي يُسلَّم إليه",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/gulf-hotel-carpet-supplier/",
+   "url": "https://adafloorprojects.com/gulf-hotel-carpet-supplier/",
+   "title": "GCC Hotel Carpet Supplier for Contractors and Procurement",
+   "meta_description": "How supply for Gulf hotel projects works: scope line by line, what contractors and procurement teams need first, markets we ship to, and what we do not publish.",
+   "h1": "GCC Hotel Carpet Supplier for Contractors and Procurement Teams",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/oman/",
+   "url": "https://adafloorprojects.com/markets/oman/",
+   "title": "Hotel Carpet Into Oman: Muscat, Salalah, Duqm – ADA Floor",
+   "meta_description": "Custom carpet for Oman: what an Omani specification turns on, where Muscat, Salalah and Duqm projects sit, route, packing, documents, and what we do not claim.",
+   "h1": "Hotel Carpet Into Oman: Muscat, Salalah, Duqm",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/hotel-renovation-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-renovation-carpet/",
+   "title": "Hotel Renovation Carpet: Replace Floors, Stay Open | ADA Floor",
+   "meta_description": "Replacing hotel carpet while the building stays open: the four things that make a refurbishment order harder, what we need before quoting, and staged delivery.",
+   "h1": "Hotel Renovation Carpet: Replacing the Floor Without Closing the Building",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/gulf-hotel-carpet-supplier/",
+   "url": "https://adafloorprojects.com/ar/gulf-hotel-carpet-supplier/",
+   "title": "مورد موكيت الفنادق لدول الخليج: توريد متكامل للمقاولين",
+   "meta_description": "ورشة سجاد مفصّل في شنتشن للمقاولين وفرق المشتريات: بنود التوريد من استلام الرسم إلى تحميل الحاوية، وإرشاد التركيب، وما لا ننشره ولماذا.",
+   "h1": "مورد موكيت الفنادق لدول الخليج: توريد متكامل للمقاولين وإدارات المشتريات",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/markets/oman/",
+   "url": "https://adafloorprojects.com/ar/markets/oman/",
+   "title": "موكيت فنادق إلى عُمان: مسقط وصلالة والدقم – ADA Floor",
+   "meta_description": "سجاد ضيافة مفصّل يُشحن إلى صحار أو مسقط أو المجمع الذي تحدده: المواصفة العُمانية، والوثائق عند الوصول، وما لا نعلنه من مشاريع وعملاء.",
+   "h1": "موكيت فنادق إلى عُمان: مسقط وصلالة والدقم",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/hotel-renovation-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-renovation-carpet/",
+   "title": "موكيت تجديد الفنادق: تغيير الأرضية دون إغلاق المبنى",
+   "meta_description": "تجديد يجري والمبنى يعمل: إنتاج على دفعات، وترقيم كل لفافة برقم الغرفة، ومطابقة الأرضية القائمة، واختبار الرطوبة، وحدود ما لا نعد به في التجديد.",
+   "h1": "موكيت تجديد الفنادق: تغيير الأرضية دون إغلاق المبنى",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/applications/stairs-and-runners/",
+   "url": "https://adafloorprojects.com/ar/applications/stairs-and-runners/",
+   "title": "موكيت الدرج والممرات في الفنادق: الأنف، الحواف، والتثبيت",
+   "meta_description": "موكيت الدرج والممرات في الفنادق: كيف يُقاس الدرج، وشكل الأنف، وتغليف الحافة، وطريقة التثبيت والاستبدال — قبل القصّ والإرسال.",
+   "h1": "موكيت الدرج والممرات في الفنادق (stair carpet): الأنف، الحواف، والتثبيت",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/stairs-and-runners/",
+   "url": "https://adafloorprojects.com/applications/stairs-and-runners/",
+   "title": "Hotel Stair Carpet and Runners: Treads, Nosing and Fixings",
+   "meta_description": "Stair carpet fails at nosings, open edges and fixings. What to settle before a flight is measured, cut and shipped — pattern, grip and reserve.",
+   "h1": "Hotel Stair Carpet and Runners: Treads, Nosing and Fixings",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-12/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-12/",
+   "title": "Hotel Carpet FAQ: Packing Marks, Nap, Shade, Quiet Rooms",
+   "meta_description": "Site answers for Gulf hotel carpet orders: package marking, nap direction across cut panels, how a shade difference is judged, and guest room quiet.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/faq-spaces-and-rooms/",
+   "url": "https://adafloorprojects.com/applications/faq-spaces-and-rooms/",
+   "title": "Hotel Carpet FAQ: Rooms, Edges and Site Conditions",
+   "meta_description": "Buyer questions on guest rooms, corridors, boardrooms and offices: edge detail, seams under chair castors, uneven slabs and raised access panels.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/markets/faq-markets-ports-and-customs/",
+   "url": "https://adafloorprojects.com/markets/faq-markets-ports-and-customs/",
+   "title": "Hotel Carpet FAQ: Gulf Ports, Customs and Conformity",
+   "meta_description": "What travels with a shipment into Saudi Arabia, Kuwait, Qatar and the UAE: importer of record, SASO and SABER, CIF terms and the right discharge port.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-packing-fire-and-tolerances/",
+   "url": "https://adafloorprojects.com/specifications/faq-packing-fire-and-tolerances/",
+   "title": "Hotel Carpet FAQ: Packing, Fire Reports, Tolerances",
+   "meta_description": "Container loading, roll storage, palletising, who owns the fire test report, and how tolerance is measured at handover on a Gulf hotel project.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/faq-samples-approval-and-orders/",
+   "url": "https://adafloorprojects.com/insights/faq-samples-approval-and-orders/",
+   "title": "Hotel Carpet FAQ: Samples, Approvals and Order Splits",
+   "meta_description": "How sampling rounds work, what a signed sample does and does not prove, and how an order splits into tranches or drops a feature room.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/construction/faq-construction-and-fibres/",
+   "url": "https://adafloorprojects.com/construction/faq-construction-and-fibres/",
+   "title": "Hotel Carpet FAQ: Constructions and Fibre Choices",
+   "meta_description": "Tufted against Axminster, pattern shift after laying, lightfastness behind glazing, and one pattern running through lobby, corridor and guest rooms.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/for-partners/faq-working-with-us-and-drawings/",
+   "url": "https://adafloorprojects.com/for-partners/faq-working-with-us-and-drawings/",
+   "title": "Hotel Carpet FAQ: Drawings, Samples and Partnership",
+   "meta_description": "What to send first, whether a PDF plan is enough, who installs on site in the Gulf, and whether a territory can be exclusive to one partner.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-13/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-13/",
+   "title": "Hotel Carpet FAQ: Stairs, Subfloors, Tiles and Shipping",
+   "meta_description": "Whether a stair is ordered by area, who owns the subfloor after demolition, quarter-turn shading, door clearance and container sweat on a Gulf crossing.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-14/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-14/",
+   "title": "Hotel Carpet FAQ: Stage Loads, Underlay and Hub Ports",
+   "meta_description": "Stage-load recovery in the ballroom, underlay chosen per space instead of hotel-wide, and who owns each leg when the vessel calls at a Gulf hub first.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar-tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/",
+   "title": "الفرق بين الموكيت المدقوق والمنسوج للفنادق | ADA Floor",
+   "meta_description": "أيّ البنيين يليق بمساحة فندقكم: المدقوق يدويًا أم المنسوج أكسمنستر؟ مقارنة بلا أرقام غير موثّقة: حرية النقشة، ثبات التكرار، سرعة العينة، وحدود كلٍّ منهما.",
+   "h1": "الفرق بين الموكيت المدقوق والمنسوج: أيّ بناء يليق بكل مساحة في مشروعكم",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/carpet-take-off-net-area-vs-order-quantity/",
+   "url": "https://adafloorprojects.com/ar/carpet-take-off-net-area-vs-order-quantity/",
+   "title": "حساب السجاد بالمتر: لماذا تزيد كمية الموكيت عن مساحة الغرفة",
+   "meta_description": "المساحة الصافية وكمية القصّ سطران مختلفان في كشف موكيت الفنادق: من أين تأتي الزيادة، وكيف تراجعونها على مخطّط الفرش قبل الاعتماد.",
+   "h1": "كمية الموكيت التي تشترونها أكبر من المساحة التي تقيسونها، والفرق يُحسب من الرسم لا من نسبة جاهزة",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-15/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-15/",
+   "title": "Hotel Carpet FAQ: Take-Offs, Tile Fixings, Splits and Records",
+   "meta_description": "Net area versus cutting quantity, tile fixings, safe order splits, and what a supply record must show before you specify.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
   }
  ],
  "failed": []

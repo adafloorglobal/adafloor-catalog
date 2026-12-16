@@ -1,263 +1,683 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-15",
- "count": 32,
+ "generated": "2026-12-16",
+ "count": 169,
  "pages": [
   {
-   "path": "/about/",
-   "url": "https://adafloorprojects.com/about/",
-   "title": "About ADA Floor — Custom Carpet Maker in Shenzhen",
-   "meta_description": "Who makes your carpet, where it is woven, how fibre and quality are decided. Registered entity and production site stated separately.",
-   "h1": "About ADA Floor — the brand, the registered entity, and the workshop behind a custom carpet",
-   "is_project_page": false
+   "path": "/how-to-read-a-carpet-spec-sheet/",
+   "url": "https://adafloorprojects.com/how-to-read-a-carpet-spec-sheet/"
   },
   {
-   "path": "/construction/",
-   "url": "https://adafloorprojects.com/construction/",
-   "title": "Carpet Construction: Axminster, Hand Tufted, Compared",
-   "meta_description": "Five constructions ADA Floor produces — hand tufted, Axminster woven, machine tufted, printed, carpet tiles — and which part of a hotel each one suits.",
-   "h1": "Constructions",
-   "is_project_page": false
+   "path": "/carpet-underlay/",
+   "url": "https://adafloorprojects.com/carpet-underlay/"
   },
   {
-   "path": "/construction/hand-tufted-carpet/",
-   "url": "https://adafloorprojects.com/construction/hand-tufted-carpet/",
-   "title": "Hand Tufted Carpet for Hotels | ADA Floor",
-   "meta_description": "Hotel hand tufted carpet made to your drawing: cut pile, carved relief, wool and viscose. Lobby, lift lobby and majlis work, shipped to the Gulf.",
-   "h1": "Hand tufted carpet — carved, sheared, and finished by hand from your project drawing",
-   "is_project_page": false
+   "path": "/dye-lots-and-colour-matching/",
+   "url": "https://adafloorprojects.com/dye-lots-and-colour-matching/"
   },
   {
-   "path": "/construction/axminster-carpet/",
-   "url": "https://adafloorprojects.com/construction/axminster-carpet/",
-   "title": "Axminster Carpet: Patterns, Construction, Installation",
-   "meta_description": "Axminster carpet for hotels: how the weave is built, what patterns and colours it holds, roll widths, and installation on site. Custom woven to your spec.",
-   "h1": "Axminster carpet — woven patterned broadloom for hotel floors that have to line up",
-   "is_project_page": false
+   "path": "/curved-and-angled-room-carpet/",
+   "url": "https://adafloorprojects.com/curved-and-angled-room-carpet/"
   },
   {
-   "path": "/construction/tufted-vs-axminster/",
-   "url": "https://adafloorprojects.com/construction/tufted-vs-axminster/",
-   "title": "Tufted vs Axminster Carpet: Hotel Comparison",
-   "meta_description": "Hand tufted vs Axminster carpet: which construction fits your area, your pattern and your lead time. Confirmed capability and unverified items, split.",
-   "h1": "Tufted vs Axminster carpet: which construction fits your area and your schedule",
-   "is_project_page": false
+   "path": "/ada-floor-site-for-gulf-projects/",
+   "url": "https://adafloorprojects.com/ada-floor-site-for-gulf-projects/"
   },
   {
-   "path": "/specifications/",
-   "url": "https://adafloorprojects.com/specifications/",
-   "title": "Carpet Specifications: Fire Rating, Tests, Delivery",
-   "meta_description": "What hotel carpet spec clauses actually mean: pile height, face weight, density, roll width, tolerance — and what we can document for each.",
-   "h1": "Hotel carpet specifications, translated into what we can actually make and document",
-   "is_project_page": false
+   "path": "/how-to-send-us-a-drawing/",
+   "url": "https://adafloorprojects.com/how-to-send-us-a-drawing/"
   },
   {
-   "path": "/specifications/fire-rating/",
-   "url": "https://adafloorprojects.com/specifications/fire-rating/",
-   "title": "Carpet Fire Rating for Hotels: Standards Explained | ADA Floor",
-   "meta_description": "EN 13501-1, ASTM E648, NFPA 701 and GB 8624: what each carpet fire test measures, when a project asks for it, and why one report cannot cover another.",
-   "h1": "Carpet fire rating for hotels: which standard your specifier is actually asking for",
-   "is_project_page": false
+   "path": "/carpet-take-off-net-area-vs-order-quantity/",
+   "url": "https://adafloorprojects.com/carpet-take-off-net-area-vs-order-quantity/"
   },
   {
-   "path": "/specifications/test-reports/",
-   "url": "https://adafloorprojects.com/specifications/test-reports/",
-   "title": "Carpet Test Reports: What They Prove | ADA Floor",
-   "meta_description": "A third-party carpet test report covers one tested sample, not your whole order. What we ship with an order, what we never will, and why.",
-   "h1": "Carpet test reports: what one document actually proves, and what it does not",
-   "is_project_page": false
+   "path": "/banyan-tree-nanjing/",
+   "url": "https://adafloorprojects.com/banyan-tree-nanjing/"
   },
   {
-   "path": "/specifications/shipping-and-packaging/",
-   "url": "https://adafloorprojects.com/specifications/shipping-and-packaging/",
-   "title": "Carpet Export Packing, Containers & Incoterms | ADA Floor",
-   "meta_description": "How custom carpet is rolled, packed, and shipped to Gulf projects: roll vs tile packing, container loading, FOB/CIF/DDP risk split, and spare storage.",
-   "h1": "Carpet export packing: how your order leaves the works and what it looks like on arrival",
-   "is_project_page": false
+   "path": "/banyan-tree-yangshuo/",
+   "url": "https://adafloorprojects.com/banyan-tree-yangshuo/"
+  },
+  {
+   "path": "/doubletree-wuxi/",
+   "url": "https://adafloorprojects.com/doubletree-wuxi/"
+  },
+  {
+   "path": "/fairmont-peace-hotel-shanghai/",
+   "url": "https://adafloorprojects.com/fairmont-peace-hotel-shanghai/"
+  },
+  {
+   "path": "/four-seasons-guangzhou/",
+   "url": "https://adafloorprojects.com/four-seasons-guangzhou/"
+  },
+  {
+   "path": "/four-seasons-shanghai/",
+   "url": "https://adafloorprojects.com/four-seasons-shanghai/"
+  },
+  {
+   "path": "/hilton-garden-inn-hengqin/",
+   "url": "https://adafloorprojects.com/hilton-garden-inn-hengqin/"
+  },
+  {
+   "path": "/intercontinental-qinhuangdao/",
+   "url": "https://adafloorprojects.com/intercontinental-qinhuangdao/"
+  },
+  {
+   "path": "/marriott-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/marriott-shanghai-pudong/"
+  },
+  {
+   "path": "/ritz-carlton-hong-kong/",
+   "url": "https://adafloorprojects.com/ritz-carlton-hong-kong/"
+  },
+  {
+   "path": "/ritz-carlton-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/ritz-carlton-shanghai-pudong/"
+  },
+  {
+   "path": "/rosewood-guangzhou/",
+   "url": "https://adafloorprojects.com/rosewood-guangzhou/"
+  },
+  {
+   "path": "/royal-pacific-hong-kong/",
+   "url": "https://adafloorprojects.com/royal-pacific-hong-kong/"
+  },
+  {
+   "path": "/sheraton-huangyan/",
+   "url": "https://adafloorprojects.com/sheraton-huangyan/"
+  },
+  {
+   "path": "/w-shanghai-the-bund/",
+   "url": "https://adafloorprojects.com/w-shanghai-the-bund/"
+  },
+  {
+   "path": "/waldorf-astoria-shanghai/",
+   "url": "https://adafloorprojects.com/waldorf-astoria-shanghai/"
+  },
+  {
+   "path": "/banyan-tree-huangshan/",
+   "url": "https://adafloorprojects.com/banyan-tree-huangshan/"
+  },
+  {
+   "path": "/before-a-carpet-container-clears-in-saudi-arabia/",
+   "url": "https://adafloorprojects.com/before-a-carpet-container-clears-in-saudi-arabia/"
+  },
+  {
+   "path": "/minimum-order-quantity-and-splitting-a-carpet-order/",
+   "url": "https://adafloorprojects.com/minimum-order-quantity-and-splitting-a-carpet-order/"
+  },
+  {
+   "path": "/carpet-approval-samples-what-each-round-decides/",
+   "url": "https://adafloorprojects.com/carpet-approval-samples-what-each-round-decides/"
+  },
+  {
+   "path": "/who-provides-the-carpet-fire-rating-on-a-gulf-project/",
+   "url": "https://adafloorprojects.com/who-provides-the-carpet-fire-rating-on-a-gulf-project/"
+  },
+  {
+   "path": "/carpet-tile-backing-and-lay-direction/",
+   "url": "https://adafloorprojects.com/carpet-tile-backing-and-lay-direction/"
+  },
+  {
+   "path": "/hotel-carpet-installation-in-the-gulf/",
+   "url": "https://adafloorprojects.com/hotel-carpet-installation-in-the-gulf/"
+  },
+  {
+   "path": "/reading-a-hotel-carpet-supply-record/",
+   "url": "https://adafloorprojects.com/reading-a-hotel-carpet-supply-record/"
+  },
+  {
+   "path": "/wall-to-wall-carpet-hotel-projects/",
+   "url": "https://adafloorprojects.com/wall-to-wall-carpet-hotel-projects/"
+  },
+  {
+   "path": "/carpet-transshipment-in-the-gulf/",
+   "url": "https://adafloorprojects.com/carpet-transshipment-in-the-gulf/"
+  },
+  {
+   "path": "/five-star-hotel-carpet-second-round/",
+   "url": "https://adafloorprojects.com/five-star-hotel-carpet-second-round/"
+  },
+  {
+   "path": "/",
+   "url": "https://adafloorprojects.com/"
+  },
+  {
+   "path": "/privacy-policy/",
+   "url": "https://adafloorprojects.com/privacy-policy/"
   },
   {
    "path": "/applications/",
-   "url": "https://adafloorprojects.com/applications/",
-   "title": "Hotel Carpet Applications: Lobby, Corridor, Mosque, Majlis",
-   "meta_description": "Carpet by hotel space: lobby, ballroom, guest room, corridor, mosque, majlis, office tiles. What fails in each area, and how the build is specified for it.",
-   "h1": "Applications",
-   "is_project_page": false
+   "url": "https://adafloorprojects.com/applications/"
   },
   {
-   "path": "/applications/hotel-lobby-carpet/",
-   "url": "https://adafloorprojects.com/applications/hotel-lobby-carpet/",
-   "title": "Hotel Lobby Carpet: Custom Axminster, Seams, Grit Wear",
-   "meta_description": "Custom hotel lobby carpet for Gulf properties. We build around grit abrasion and seam visibility, not a material list. Specs confirmed before weaving.",
-   "h1": "Hotel Lobby Carpet Built Around Grit and Seams",
-   "is_project_page": false
+   "path": "/construction/",
+   "url": "https://adafloorprojects.com/construction/"
   },
   {
-   "path": "/applications/ballroom-carpet/",
-   "url": "https://adafloorprojects.com/applications/ballroom-carpet/",
-   "title": "Ballroom Carpet for Hotels: Wide Rolls & Fire Rating",
-   "meta_description": "Custom ballroom carpet for hotels and banquet halls. Seamless width, fire standards, rig loading and changeover are handled before weaving starts.",
-   "h1": "Ballroom Carpet Planned Around Width, Fire and Rigging",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/guest-room-carpet/",
-   "url": "https://adafloorprojects.com/applications/guest-room-carpet/",
-   "title": "Hotel Guest Room Carpet: Colour Match & Quiet Floors",
-   "meta_description": "Custom hotel guest room carpet and carpet tiles for Gulf hotels. Batch colour control, underfoot noise and soiling addressed before weaving.",
-   "h1": "Guest Room Carpet Judged on Shade, Noise and Stains",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/corridor-carpet/",
-   "url": "https://adafloorprojects.com/applications/corridor-carpet/",
-   "title": "Hotel Corridor Carpet: Castor Wear, Edges, Tiles",
-   "meta_description": "Custom hotel corridor carpet for Gulf properties. Built for trolley loads, edge fraying and staged replacement with matching tiles.",
-   "h1": "Corridor Carpet Engineered for Trolleys, Edges and Replacement",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/mosque-carpet/",
-   "url": "https://adafloorprojects.com/applications/mosque-carpet/",
-   "title": "Mosque Carpet: Rolls, Mihrab Repeats, Qibla Alignment",
-   "meta_description": "Custom mosque carpet in axminster woven and hand-tufted construction. Mihrab repeats, qibla-direction seams, cut pile for bare feet.",
-   "h1": "Mosque Carpet Built Around Prayer Rows, Not Just a Floor",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/office-carpet-tiles/",
-   "url": "https://adafloorprojects.com/applications/office-carpet-tiles/",
-   "title": "Office Carpet Tiles: 50x50, Replacement Lots, Access Floors",
-   "meta_description": "Carpet tiles for offices and fit-outs: 50x50 modules, staggered replacement without shade bands, chair-castor and acoustic performance.",
-   "h1": "Office Carpet Tiles That Can Actually Be Replaced One at a Time",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/residential-majlis-carpet/",
-   "url": "https://adafloorprojects.com/applications/residential-majlis-carpet/",
-   "title": "Majlis Carpet: Wall-to-Wall, L-Shapes, Barefoot Comfort",
-   "meta_description": "Custom majlis carpet for Arabic seating rooms: wall-to-wall runs, L-shaped borders, bound edges, underfoot comfort, sand and cleaning.",
-   "h1": "Majlis Carpet Made for a Room With No Furniture in It",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/meeting-room-carpet/",
-   "url": "https://adafloorprojects.com/applications/meeting-room-carpet/",
-   "title": "Meeting Room and Boardroom Carpet: Castors and Borders",
-   "meta_description": "Custom meeting-room and boardroom carpet: inset borders woven into the piece, dense low pile for task chairs, dye-lot matched to the corridor it opens onto.",
-   "h1": "Meeting Room Carpet Where the Border, the Castors and the Colour Match Are Decided Before Weaving",
-   "is_project_page": false
+   "path": "/specifications/",
+   "url": "https://adafloorprojects.com/specifications/"
   },
   {
    "path": "/markets/",
-   "url": "https://adafloorprojects.com/markets/",
-   "title": "Carpet for Saudi, UAE, Qatar, Kuwait and Oman Projects",
-   "meta_description": "Where ADA Floor ships project carpet: Saudi Arabia, UAE, Qatar and Kuwait, quoted city by city — ports, inland legs, documents and approval cycles per market.",
-   "h1": "Markets",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/",
-   "title": "Carpet Supplier Saudi Arabia | Custom Hotel & Mosque Carpet",
-   "meta_description": "Custom contract carpet for KSA projects: Axminster and hand-tufted builds, batch control, Jeddah/Dammam shipping, export documents, FOB/CIF/DDP.",
-   "h1": "Carpet Supplier for Saudi Arabia Projects: How We Actually Work Into the Kingdom",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/riyadh/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/",
-   "title": "Riyadh Carpet for Hotel Projects: Submittals & Inland Freight",
-   "meta_description": "Custom carpet for Riyadh projects: consultant submittals, the overland inland leg, refit windows, SABER and SBC 801 context. Made to order; no retail rolls.",
-   "h1": "Carpet for Riyadh Projects: Approval Routes, Inland Distance, Short Refit Windows",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/jeddah/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/",
-   "title": "Jeddah Hotel Carpet: Made-to-Order Supply into Jeddah",
-   "meta_description": "Custom contract carpet for Jeddah projects: Red Sea arrival, refurbishment phasing, batch control, SABER and SBC 801 paperwork, FOB/CIF. No stock or install.",
-   "h1": "Carpet for Jeddah Hotel Projects: The Red Sea Side of a Saudi Order",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/saudi-arabia/dammam/",
-   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/",
-   "title": "Dammam & Eastern Province Carpet: Project Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Dammam, Khobar and Dhahran: multi-building batches, King Abdulaziz Port, corporate submittals, fire basis. FOB/CIF, no local install.",
-   "h1": "Carpet for Dammam and the Eastern Province: Corporate Schedules, Port Distance",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/",
-   "title": "Carpet Supplier UAE | Office Tiles & Hotel Refurb Carpet",
-   "meta_description": "Custom carpet for UAE fit-outs: staged container supply, replacement tile lots, Jebel Ali shipping, export documents, FOB/CIF/DDP terms.",
-   "h1": "Carpet Supplier for the UAE: Tiles, Refurb Rolls, and Shipments That Arrive in Phases",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/dubai/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/",
-   "title": "Carpet Supplier in Dubai: Made-to-Order vs Stock Rolls",
-   "meta_description": "Dubai project carpet and carpet tiles made to order: your pattern, colour match and roll width, batch control across phases, UAE fire code context. No Dubai stock or fitting.",
-   "h1": "Carpet Supplier in Dubai: Made-to-Order Versus Stock Rolls",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/united-arab-emirates/abu-dhabi/",
-   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/",
-   "title": "Abu Dhabi Project Carpet: Documentation-Led Supply | ADA Floor",
-   "meta_description": "Made-to-order carpet for Abu Dhabi projects: material submittals, Estidama and fire-code context, phased resort refits. No stock, showroom or fitting claims.",
-   "h1": "Carpet for Abu Dhabi Projects: Documentation-Led Procurement",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/qatar/",
-   "url": "https://adafloorprojects.com/markets/qatar/",
-   "title": "Carpet Supplier Qatar | Hotel Refurb & Mosque Carpet",
-   "meta_description": "Custom carpet for Qatari projects: refurb-cycle rolls, prayer-hall carpet, Hamad Port shipping, export documents, FOB/CIF terms, staged lots.",
-   "h1": "Carpet Supplier for Qatar: Refurb Cycles, Prayer Halls, and Project-by-Project Supply",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/kuwait/",
-   "url": "https://adafloorprojects.com/markets/kuwait/",
-   "title": "Carpet Supplier Kuwait: Hotel, Mosque, Diwaniya | ADA Floor",
-   "meta_description": "Made-to-order carpet into Kuwait: hotel zones, mosque and majlis fields, EN 13501-1 or ASTM E648 clauses, Shuwaikh shipping, FOB/CIF/DDP, Arabic documentation.",
-   "h1": "Custom Carpet Into Kuwait: Kuwait City, Salmiya and Hawalli Projects",
-   "is_project_page": false
+   "url": "https://adafloorprojects.com/markets/"
   },
   {
    "path": "/projects/",
-   "url": "https://adafloorprojects.com/projects/",
-   "title": "Hotel Project Records: 17 Five-Star Carpet Projects",
-   "meta_description": "Manufacturing records for seventeen five-star hotels: property, opening date, room count, and the carpet ADA Floor made, from our own project files.",
-   "h1": "Hotel Project Records",
-   "is_project_page": false
+   "url": "https://adafloorprojects.com/projects/"
   },
   {
-   "path": "/insights/",
-   "url": "https://adafloorprojects.com/insights/",
-   "title": "Hotel Carpet Buying Notes: Price, Lead Time, Fire Ratings",
-   "meta_description": "Buying guides for custom hotel carpet: choosing by area, lead time breakdown, fire ratings explained, and wool versus synthetic for Gulf properties.",
-   "h1": "Hotel carpet buying guides, written from the production side",
-   "is_project_page": false
+   "path": "/about/",
+   "url": "https://adafloorprojects.com/about/"
   },
   {
    "path": "/for-partners/",
-   "url": "https://adafloorprojects.com/for-partners/",
-   "title": "Work With ADA Floor — Specs, Samples, Distribution",
-   "meta_description": "Spec sheets for tender packs, sampling before production, sample packs sent to site, and distribution terms for flooring agents across the Gulf.",
-   "h1": "Work with ADA Floor — specification support, sampling, and partnership terms",
-   "is_project_page": false
+   "url": "https://adafloorprojects.com/for-partners/"
   },
   {
    "path": "/contact/",
-   "url": "https://adafloorprojects.com/contact/",
-   "title": "Request a Hotel Carpet Quote | ADA Floor",
-   "meta_description": "Send drawings, room list, and pile spec for a custom hotel carpet quote. Spec sheets, samples, WhatsApp reply to Gulf projects.",
-   "h1": "Request a hotel carpet quote — what to send and what you get back",
-   "is_project_page": false
+   "url": "https://adafloorprojects.com/contact/"
+  },
+  {
+   "path": "/insights/",
+   "url": "https://adafloorprojects.com/insights/"
+  },
+  {
+   "path": "/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-lobby-carpet/"
+  },
+  {
+   "path": "/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/applications/ballroom-carpet/"
+  },
+  {
+   "path": "/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/guest-room-carpet/"
+  },
+  {
+   "path": "/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/applications/corridor-carpet/"
+  },
+  {
+   "path": "/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/applications/mosque-carpet/"
+  },
+  {
+   "path": "/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/applications/office-carpet-tiles/"
+  },
+  {
+   "path": "/applications/residential-majlis-carpet/",
+   "url": "https://adafloorprojects.com/applications/residential-majlis-carpet/"
+  },
+  {
+   "path": "/construction/hand-tufted-carpet/",
+   "url": "https://adafloorprojects.com/construction/hand-tufted-carpet/"
+  },
+  {
+   "path": "/construction/axminster-carpet/",
+   "url": "https://adafloorprojects.com/construction/axminster-carpet/"
+  },
+  {
+   "path": "/construction/tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/construction/tufted-vs-axminster/"
+  },
+  {
+   "path": "/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/specifications/fire-rating/"
+  },
+  {
+   "path": "/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/specifications/test-reports/"
+  },
+  {
+   "path": "/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/specifications/shipping-and-packaging/"
+  },
+  {
+   "path": "/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/"
+  },
+  {
+   "path": "/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/"
+  },
+  {
+   "path": "/markets/qatar/",
+   "url": "https://adafloorprojects.com/markets/qatar/"
+  },
+  {
+   "path": "/insights/hotel-carpet-selection-guide/",
+   "url": "https://adafloorprojects.com/insights/hotel-carpet-selection-guide/"
+  },
+  {
+   "path": "/insights/custom-carpet-lead-time/",
+   "url": "https://adafloorprojects.com/insights/custom-carpet-lead-time/"
+  },
+  {
+   "path": "/insights/carpet-fire-ratings-explained/",
+   "url": "https://adafloorprojects.com/insights/carpet-fire-ratings-explained/"
+  },
+  {
+   "path": "/insights/wool-vs-synthetic-for-hotels/",
+   "url": "https://adafloorprojects.com/insights/wool-vs-synthetic-for-hotels/"
+  },
+  {
+   "path": "/ar/",
+   "url": "https://adafloorprojects.com/ar/"
+  },
+  {
+   "path": "/ar/applications/",
+   "url": "https://adafloorprojects.com/ar/applications/"
+  },
+  {
+   "path": "/ar/markets/",
+   "url": "https://adafloorprojects.com/ar/markets/"
+  },
+  {
+   "path": "/ar/applications/hotel-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-carpet/"
+  },
+  {
+   "path": "/ar/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/mosque-carpet/"
+  },
+  {
+   "path": "/ar/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/ar/applications/office-carpet-tiles/"
+  },
+  {
+   "path": "/ar/applications/majlis-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/majlis-carpet/"
+  },
+  {
+   "path": "/ar/specifications/",
+   "url": "https://adafloorprojects.com/ar/specifications/"
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/"
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/"
+  },
+  {
+   "path": "/ar/markets/qatar/",
+   "url": "https://adafloorprojects.com/ar/markets/qatar/"
+  },
+  {
+   "path": "/ar/contact/",
+   "url": "https://adafloorprojects.com/ar/contact/"
+  },
+  {
+   "path": "/ar/specifications/tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/ar/specifications/tufted-vs-axminster/"
+  },
+  {
+   "path": "/applications/hotel-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-carpet/"
+  },
+  {
+   "path": "/insights/custom-carpet-price-factors/",
+   "url": "https://adafloorprojects.com/insights/custom-carpet-price-factors/"
+  },
+  {
+   "path": "/markets/kuwait/",
+   "url": "https://adafloorprojects.com/markets/kuwait/"
+  },
+  {
+   "path": "/ar/projects/",
+   "url": "https://adafloorprojects.com/ar/projects/"
+  },
+  {
+   "path": "/ar/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-lobby-carpet/"
+  },
+  {
+   "path": "/ar/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/ballroom-carpet/"
+  },
+  {
+   "path": "/ar/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/guest-room-carpet/"
+  },
+  {
+   "path": "/ar/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/corridor-carpet/"
+  },
+  {
+   "path": "/ar/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/ar/specifications/fire-rating/"
+  },
+  {
+   "path": "/ar/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/ar/specifications/test-reports/"
+  },
+  {
+   "path": "/ar/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/ar/specifications/shipping-and-packaging/"
+  },
+  {
+   "path": "/ar/markets/kuwait/",
+   "url": "https://adafloorprojects.com/ar/markets/kuwait/"
+  },
+  {
+   "path": "/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/riyadh/"
+  },
+  {
+   "path": "/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/jeddah/"
+  },
+  {
+   "path": "/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/markets/saudi-arabia/dammam/"
+  },
+  {
+   "path": "/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/dubai/"
+  },
+  {
+   "path": "/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/markets/united-arab-emirates/abu-dhabi/"
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/jeddah/"
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/riyadh/"
+  },
+  {
+   "path": "/ar/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/ar/markets/saudi-arabia/dammam/"
+  },
+  {
+   "path": "/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/applications/meeting-room-carpet/"
+  },
+  {
+   "path": "/es/",
+   "url": "https://adafloorprojects.com/es/"
+  },
+  {
+   "path": "/fr/",
+   "url": "https://adafloorprojects.com/fr/"
+  },
+  {
+   "path": "/it/",
+   "url": "https://adafloorprojects.com/it/"
+  },
+  {
+   "path": "/de/",
+   "url": "https://adafloorprojects.com/de/"
+  },
+  {
+   "path": "/pt/",
+   "url": "https://adafloorprojects.com/pt/"
+  },
+  {
+   "path": "/ms/",
+   "url": "https://adafloorprojects.com/ms/"
+  },
+  {
+   "path": "/ja/",
+   "url": "https://adafloorprojects.com/ja/"
+  },
+  {
+   "path": "/ko/",
+   "url": "https://adafloorprojects.com/ko/"
+  },
+  {
+   "path": "/zh-hans/",
+   "url": "https://adafloorprojects.com/zh-hans/"
+  },
+  {
+   "path": "/zh-hant/",
+   "url": "https://adafloorprojects.com/zh-hant/"
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/dubai/"
+  },
+  {
+   "path": "/ar/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/ar/markets/united-arab-emirates/abu-dhabi/"
+  },
+  {
+   "path": "/ar/about/",
+   "url": "https://adafloorprojects.com/ar/about/"
+  },
+  {
+   "path": "/ar/construction/",
+   "url": "https://adafloorprojects.com/ar/construction/"
+  },
+  {
+   "path": "/ar/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/meeting-room-carpet/"
+  },
+  {
+   "path": "/ar/insights/",
+   "url": "https://adafloorprojects.com/ar/insights/"
+  },
+  {
+   "path": "/ar/insights/carpet-fire-ratings-explained/",
+   "url": "https://adafloorprojects.com/ar/insights/carpet-fire-ratings-explained/"
+  },
+  {
+   "path": "/ar/insights/custom-carpet-lead-time/",
+   "url": "https://adafloorprojects.com/ar/insights/custom-carpet-lead-time/"
+  },
+  {
+   "path": "/ar/insights/how-to-read-a-carpet-spec-sheet/",
+   "url": "https://adafloorprojects.com/ar/insights/how-to-read-a-carpet-spec-sheet/"
+  },
+  {
+   "path": "/ar/insights/how-to-send-us-a-drawing/",
+   "url": "https://adafloorprojects.com/ar/insights/how-to-send-us-a-drawing/"
+  },
+  {
+   "path": "/ar/construction/hand-tufted-carpet/",
+   "url": "https://adafloorprojects.com/ar/construction/hand-tufted-carpet/"
+  },
+  {
+   "path": "/ar/construction/axminster-carpet/",
+   "url": "https://adafloorprojects.com/ar/construction/axminster-carpet/"
+  },
+  {
+   "path": "/ar/insights/hotel-carpet-selection-guide/",
+   "url": "https://adafloorprojects.com/ar/insights/hotel-carpet-selection-guide/"
+  },
+  {
+   "path": "/ar/insights/wool-vs-synthetic-for-hotels/",
+   "url": "https://adafloorprojects.com/ar/insights/wool-vs-synthetic-for-hotels/"
+  },
+  {
+   "path": "/ar/insights/custom-carpet-price-factors/",
+   "url": "https://adafloorprojects.com/ar/insights/custom-carpet-price-factors/"
+  },
+  {
+   "path": "/ar/for-partners/",
+   "url": "https://adafloorprojects.com/ar/for-partners/"
+  },
+  {
+   "path": "/ar/carpet-underlay/",
+   "url": "https://adafloorprojects.com/ar/carpet-underlay/"
+  },
+  {
+   "path": "/ar/dye-lots-and-colour-matching/",
+   "url": "https://adafloorprojects.com/ar/dye-lots-and-colour-matching/"
+  },
+  {
+   "path": "/ar/curved-and-angled-room-carpet/",
+   "url": "https://adafloorprojects.com/ar/curved-and-angled-room-carpet/"
+  },
+  {
+   "path": "/ar/ada-floor-site-for-gulf-projects/",
+   "url": "https://adafloorprojects.com/ar/ada-floor-site-for-gulf-projects/"
+  },
+  {
+   "path": "/ar/projects/banyan-tree-nanjing/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-nanjing/"
+  },
+  {
+   "path": "/ar/projects/banyan-tree-yangshuo/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-yangshuo/"
+  },
+  {
+   "path": "/ar/projects/doubletree-wuxi/",
+   "url": "https://adafloorprojects.com/ar/projects/doubletree-wuxi/"
+  },
+  {
+   "path": "/ar/projects/fairmont-peace-hotel-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/fairmont-peace-hotel-shanghai/"
+  },
+  {
+   "path": "/ar/projects/four-seasons-guangzhou/",
+   "url": "https://adafloorprojects.com/ar/projects/four-seasons-guangzhou/"
+  },
+  {
+   "path": "/ar/projects/four-seasons-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/four-seasons-shanghai/"
+  },
+  {
+   "path": "/ar/projects/hilton-garden-inn-hengqin/",
+   "url": "https://adafloorprojects.com/ar/projects/hilton-garden-inn-hengqin/"
+  },
+  {
+   "path": "/ar/projects/intercontinental-qinhuangdao/",
+   "url": "https://adafloorprojects.com/ar/projects/intercontinental-qinhuangdao/"
+  },
+  {
+   "path": "/ar/projects/marriott-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/ar/projects/marriott-shanghai-pudong/"
+  },
+  {
+   "path": "/ar/projects/ritz-carlton-hong-kong/",
+   "url": "https://adafloorprojects.com/ar/projects/ritz-carlton-hong-kong/"
+  },
+  {
+   "path": "/ar/projects/ritz-carlton-shanghai-pudong/",
+   "url": "https://adafloorprojects.com/ar/projects/ritz-carlton-shanghai-pudong/"
+  },
+  {
+   "path": "/ar/projects/rosewood-guangzhou/",
+   "url": "https://adafloorprojects.com/ar/projects/rosewood-guangzhou/"
+  },
+  {
+   "path": "/ar/projects/royal-pacific-hong-kong/",
+   "url": "https://adafloorprojects.com/ar/projects/royal-pacific-hong-kong/"
+  },
+  {
+   "path": "/ar/projects/sheraton-huangyan/",
+   "url": "https://adafloorprojects.com/ar/projects/sheraton-huangyan/"
+  },
+  {
+   "path": "/ar/projects/w-shanghai-the-bund/",
+   "url": "https://adafloorprojects.com/ar/projects/w-shanghai-the-bund/"
+  },
+  {
+   "path": "/ar/projects/waldorf-astoria-shanghai/",
+   "url": "https://adafloorprojects.com/ar/projects/waldorf-astoria-shanghai/"
+  },
+  {
+   "path": "/ar/projects/banyan-tree-huangshan/",
+   "url": "https://adafloorprojects.com/ar/projects/banyan-tree-huangshan/"
+  },
+  {
+   "path": "/ar/before-a-carpet-container-clears-in-saudi-arabia/",
+   "url": "https://adafloorprojects.com/ar/before-a-carpet-container-clears-in-saudi-arabia/"
+  },
+  {
+   "path": "/faq/",
+   "url": "https://adafloorprojects.com/faq/"
+  },
+  {
+   "path": "/ar/hotel-carpet-installation-in-the-gulf/",
+   "url": "https://adafloorprojects.com/ar/hotel-carpet-installation-in-the-gulf/"
+  },
+  {
+   "path": "/gulf-hotel-carpet-supplier/",
+   "url": "https://adafloorprojects.com/gulf-hotel-carpet-supplier/"
+  },
+  {
+   "path": "/markets/oman/",
+   "url": "https://adafloorprojects.com/markets/oman/"
+  },
+  {
+   "path": "/applications/hotel-renovation-carpet/",
+   "url": "https://adafloorprojects.com/applications/hotel-renovation-carpet/"
+  },
+  {
+   "path": "/ar/gulf-hotel-carpet-supplier/",
+   "url": "https://adafloorprojects.com/ar/gulf-hotel-carpet-supplier/"
+  },
+  {
+   "path": "/ar/markets/oman/",
+   "url": "https://adafloorprojects.com/ar/markets/oman/"
+  },
+  {
+   "path": "/ar/applications/hotel-renovation-carpet/",
+   "url": "https://adafloorprojects.com/ar/applications/hotel-renovation-carpet/"
+  },
+  {
+   "path": "/ar/applications/stairs-and-runners/",
+   "url": "https://adafloorprojects.com/ar/applications/stairs-and-runners/"
+  },
+  {
+   "path": "/applications/stairs-and-runners/",
+   "url": "https://adafloorprojects.com/applications/stairs-and-runners/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-12/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-12/"
+  },
+  {
+   "path": "/applications/faq-spaces-and-rooms/",
+   "url": "https://adafloorprojects.com/applications/faq-spaces-and-rooms/"
+  },
+  {
+   "path": "/markets/faq-markets-ports-and-customs/",
+   "url": "https://adafloorprojects.com/markets/faq-markets-ports-and-customs/"
+  },
+  {
+   "path": "/specifications/faq-packing-fire-and-tolerances/",
+   "url": "https://adafloorprojects.com/specifications/faq-packing-fire-and-tolerances/"
+  },
+  {
+   "path": "/insights/faq-samples-approval-and-orders/",
+   "url": "https://adafloorprojects.com/insights/faq-samples-approval-and-orders/"
+  },
+  {
+   "path": "/construction/faq-construction-and-fibres/",
+   "url": "https://adafloorprojects.com/construction/faq-construction-and-fibres/"
+  },
+  {
+   "path": "/for-partners/faq-working-with-us-and-drawings/",
+   "url": "https://adafloorprojects.com/for-partners/faq-working-with-us-and-drawings/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-13/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-13/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-14/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-14/"
+  },
+  {
+   "path": "/ar-tufted-vs-axminster/",
+   "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/"
+  },
+  {
+   "path": "/ar/carpet-take-off-net-area-vs-order-quantity/",
+   "url": "https://adafloorprojects.com/ar/carpet-take-off-net-area-vs-order-quantity/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-15/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-15/"
   }
  ],
  "failed": []
