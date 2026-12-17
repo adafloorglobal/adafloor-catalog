@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -1416,87 +1416,6 @@
    "is_project_page": false
   },
   {
-   "path": "/specifications/faq-2026-12-12/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-12/",
-   "title": "Hotel Carpet FAQ: Packing Marks, Nap, Shade, Quiet Rooms",
-   "meta_description": "Site answers for Gulf hotel carpet orders: package marking, nap direction across cut panels, how a shade difference is judged, and guest room quiet.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/applications/faq-spaces-and-rooms/",
-   "url": "https://adafloorprojects.com/applications/faq-spaces-and-rooms/",
-   "title": "Hotel Carpet FAQ: Rooms, Edges and Site Conditions",
-   "meta_description": "Buyer questions on guest rooms, corridors, boardrooms and offices: edge detail, seams under chair castors, uneven slabs and raised access panels.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/markets/faq-markets-ports-and-customs/",
-   "url": "https://adafloorprojects.com/markets/faq-markets-ports-and-customs/",
-   "title": "Hotel Carpet FAQ: Gulf Ports, Customs and Conformity",
-   "meta_description": "What travels with a shipment into Saudi Arabia, Kuwait, Qatar and the UAE: importer of record, SASO and SABER, CIF terms and the right discharge port.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/specifications/faq-packing-fire-and-tolerances/",
-   "url": "https://adafloorprojects.com/specifications/faq-packing-fire-and-tolerances/",
-   "title": "Hotel Carpet FAQ: Packing, Fire Reports, Tolerances",
-   "meta_description": "Container loading, roll storage, palletising, who owns the fire test report, and how tolerance is measured at handover on a Gulf hotel project.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/insights/faq-samples-approval-and-orders/",
-   "url": "https://adafloorprojects.com/insights/faq-samples-approval-and-orders/",
-   "title": "Hotel Carpet FAQ: Samples, Approvals and Order Splits",
-   "meta_description": "How sampling rounds work, what a signed sample does and does not prove, and how an order splits into tranches or drops a feature room.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/construction/faq-construction-and-fibres/",
-   "url": "https://adafloorprojects.com/construction/faq-construction-and-fibres/",
-   "title": "Hotel Carpet FAQ: Constructions and Fibre Choices",
-   "meta_description": "Tufted against Axminster, pattern shift after laying, lightfastness behind glazing, and one pattern running through lobby, corridor and guest rooms.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/for-partners/faq-working-with-us-and-drawings/",
-   "url": "https://adafloorprojects.com/for-partners/faq-working-with-us-and-drawings/",
-   "title": "Hotel Carpet FAQ: Drawings, Samples and Partnership",
-   "meta_description": "What to send first, whether a PDF plan is enough, who installs on site in the Gulf, and whether a territory can be exclusive to one partner.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/specifications/faq-2026-12-13/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-13/",
-   "title": "Hotel Carpet FAQ: Stairs, Subfloors, Tiles and Shipping",
-   "meta_description": "Whether a stair is ordered by area, who owns the subfloor after demolition, quarter-turn shading, door clearance and container sweat on a Gulf crossing.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
-   "path": "/specifications/faq-2026-12-14/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-14/",
-   "title": "Hotel Carpet FAQ: Stage Loads, Underlay and Hub Ports",
-   "meta_description": "Stage-load recovery in the ballroom, underlay chosen per space instead of hotel-wide, and who owns each leg when the vessel calls at a Gulf hub first.",
-   "h1": "",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
    "path": "/ar-tufted-vs-axminster/",
    "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/",
    "title": "الفرق بين الموكيت المدقوق والمنسوج للفنادق | ADA Floor",
@@ -1515,10 +1434,19 @@
    "is_project_page": false
   },
   {
-   "path": "/specifications/faq-2026-12-15/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-15/",
-   "title": "Hotel Carpet FAQ: Take-Offs, Tile Fixings, Splits and Records",
-   "meta_description": "Net area versus cutting quantity, tile fixings, safe order splits, and what a supply record must show before you specify.",
+   "path": "/specifications/faq-2026-12-16/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-16/",
+   "title": "Hotel Carpet FAQ: Terms, Photos, Density, Seams, Junctions",
+   "meta_description": "What FOB and CIF actually move, how to photograph an existing floor, a shared density column, tonal lines at seams, and who owns the carpet-to-stone junction.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-17/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-17/",
+   "title": "Hotel Carpet FAQ: Sample Rounds, Labels and Fire Tests",
+   "meta_description": "What each sample round decides, what a screen preview hides, how to label attachments so replies do not stall, and the two ways to close a fire clause.",
    "h1": "",
    "lang": "en",
    "is_project_page": false

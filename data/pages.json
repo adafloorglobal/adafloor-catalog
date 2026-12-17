@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-16",
- "count": 169,
+ "generated": "2026-12-17",
+ "count": 161,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -632,42 +632,6 @@
    "url": "https://adafloorprojects.com/applications/stairs-and-runners/"
   },
   {
-   "path": "/specifications/faq-2026-12-12/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-12/"
-  },
-  {
-   "path": "/applications/faq-spaces-and-rooms/",
-   "url": "https://adafloorprojects.com/applications/faq-spaces-and-rooms/"
-  },
-  {
-   "path": "/markets/faq-markets-ports-and-customs/",
-   "url": "https://adafloorprojects.com/markets/faq-markets-ports-and-customs/"
-  },
-  {
-   "path": "/specifications/faq-packing-fire-and-tolerances/",
-   "url": "https://adafloorprojects.com/specifications/faq-packing-fire-and-tolerances/"
-  },
-  {
-   "path": "/insights/faq-samples-approval-and-orders/",
-   "url": "https://adafloorprojects.com/insights/faq-samples-approval-and-orders/"
-  },
-  {
-   "path": "/construction/faq-construction-and-fibres/",
-   "url": "https://adafloorprojects.com/construction/faq-construction-and-fibres/"
-  },
-  {
-   "path": "/for-partners/faq-working-with-us-and-drawings/",
-   "url": "https://adafloorprojects.com/for-partners/faq-working-with-us-and-drawings/"
-  },
-  {
-   "path": "/specifications/faq-2026-12-13/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-13/"
-  },
-  {
-   "path": "/specifications/faq-2026-12-14/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-14/"
-  },
-  {
    "path": "/ar-tufted-vs-axminster/",
    "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/"
   },
@@ -676,8 +640,12 @@
    "url": "https://adafloorprojects.com/ar/carpet-take-off-net-area-vs-order-quantity/"
   },
   {
-   "path": "/specifications/faq-2026-12-15/",
-   "url": "https://adafloorprojects.com/specifications/faq-2026-12-15/"
+   "path": "/specifications/faq-2026-12-16/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-16/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-17/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-17/"
   }
  ],
  "failed": []
