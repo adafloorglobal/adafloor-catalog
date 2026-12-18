@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -304,6 +304,33 @@
    "url": "https://adafloorprojects.com/five-star-hotel-carpet-second-round/",
    "title": "Five-Star Hotel Carpet: Specifying for the Second Round",
    "meta_description": "Hotel records show the same building buying carpet again on a long cycle. What to fix in a specification now so a later top-up order still matches.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/container-shipping-suez-cape-50-50/",
+   "url": "https://adafloorprojects.com/container-shipping-suez-cape-50-50/",
+   "title": "Container Ships Split the Suez and the Cape Evenly Again",
+   "meta_description": "Suez took 50% of container crossings in the two weeks to 6 December 2026, up from 29% in September. What that does and does not change for a delivery date.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/eu-textile-passport-planning-date-2027/",
+   "url": "https://adafloorprojects.com/eu-textile-passport-planning-date-2027/",
+   "title": "EU Textile Passport: Planning Date Is Q4 2027",
+   "meta_description": "No EU textile passport application date exists yet; the Commission plans the apparel act for Q4 2027. What a buyer can request now, and what a factory can evidence.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/index-saudi-arabia-2027-riyadh-front/",
+   "url": "https://adafloorprojects.com/index-saudi-arabia-2027-riyadh-front/",
+   "title": "INDEX Saudi Arabia Returns to Riyadh Front Sept 2027",
+   "meta_description": "dmg events lists INDEX Saudi Arabia for 11–13 September 2027 at Riyadh Front, with hospitality and workplace shows in the same window.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
@@ -1448,6 +1475,276 @@
    "title": "Hotel Carpet FAQ: Sample Rounds, Labels and Fire Tests",
    "meta_description": "What each sample round decides, what a screen preview hides, how to label attachments so replies do not stall, and the two ways to close a fire clause.",
    "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/brand/",
+   "url": "https://adafloorprojects.com/brand/",
+   "title": "Brand Story — ADA Floor, bespoke carpet since 2001 – ADA Floor",
+   "meta_description": "",
+   "h1": "Brand Story — ADA Floor, bespoke carpet since 2001",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/carpet-approval-samples-what-each-round-decides/",
+   "url": "https://adafloorprojects.com/ar/carpet-approval-samples-what-each-round-decides/",
+   "title": "عينات موكيت الفنادق: كلّ جولة تحسم قرارًا واحدًا",
+   "meta_description": "جولات اعتماد موكيت الفنادق ثلاث: البنية، ثمّ اللون، ثمّ المقياس. ما الذي تُغلقه كلّ جولة، ولماذا لا يبدأ الإنتاج بلون اعتُمد في صورة.",
+   "h1": "عينات موكيت الفنادق: كلّ جولة تحسم قرارًا واحدًا",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/news/",
+   "url": "https://adafloorprojects.com/news/",
+   "title": "Industry Briefs — ADA Floor",
+   "meta_description": "Short notes on freight routing, product compliance and Gulf buying events, each with its source and publication date.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/specifications/",
+   "url": "https://adafloorprojects.com/zh-hans/specifications/",
+   "title": "酒店地毯规格对照：招标怎么写，我们这边怎么做 – ADA Floor",
+   "meta_description": "条款对照表：绒高、面重、门幅、阻燃逐条写明我们做得到什么、公差在哪一步守住、要哪份文件证明；没有实测记录的格子留空不编。",
+   "h1": "酒店地毯规格对照：招标怎么写，我们这边怎么做",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/specifications/fire-rating/",
+   "url": "https://adafloorprojects.com/zh-hans/specifications/fire-rating/",
+   "title": "酒店地毯阻燃等级：规格方真正要的是哪个标准 – ADA Floor",
+   "meta_description": "EN 13501-1、ASTM E648、NFPA 701、GB 8624 各测什么、结果怎么写、什么时候会被要求；本站在项目页面确认之前不写任何阻燃等级。",
+   "h1": "酒店地毯阻燃等级：规格方真正要的是哪一个标准",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/specifications/test-reports/",
+   "url": "https://adafloorprojects.com/zh-hans/specifications/test-reports/",
+   "title": "地毯检测报告：一份文件证明了什么，不证明什么 – ADA Floor",
+   "meta_description": "第三方报告的六条限制、我们持有的报告清单、随订单交付哪些文件；没有的报告写明没有，不拿类似结构的报告顶替。",
+   "h1": "地毯检测报告：一份文件证明了什么，不证明什么",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/specifications/shipping-and-packaging/",
+   "url": "https://adafloorprojects.com/zh-hans/specifications/shipping-and-packaging/",
+   "title": "地毯出口包装：货怎么出厂、到货是什么样 – ADA Floor",
+   "meta_description": "卷材、方块毯、定制件怎么包；柜怎么装；FOB/CIF/DDP 各把什么风险挪给您；沙特定打托通函现状；没测过的装箱数与天数不公布。",
+   "h1": "地毯出口包装：货怎么出厂、到货时应该是什么样",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/",
+   "title": "酒店地毯按空间选型：大堂·宴会厅·客房·走廊·会议室 – ADA Floor",
+   "meta_description": "酒店地毯按空间讲规格：大堂、宴会厅、客房、走廊、会议室——每个空间怎么坏、我们怎么做、规格条款怎么写。",
+   "h1": "酒店地毯按空间选型",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/hotel-lobby-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/hotel-lobby-carpet/",
+   "title": "酒店大堂地毯：先解决砂粒磨损与接缝可见 – ADA Floor",
+   "meta_description": "海湾酒店大堂地毯定制：我们围绕砂粒磨损和接缝可见做构造，绒高克重密度未实测一律不写，规格在上机之前逐条签字确认。",
+   "h1": "酒店大堂地毯：先把砂粒和接缝这两件事解决",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/ballroom-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/ballroom-carpet/",
+   "title": "宴会厅地毯：先算门幅、阻燃和吊装 – ADA Floor",
+   "meta_description": "酒店宴会厅地毯定制：门幅决定无缝还是分块，阻燃先确认文件，舞台与隔断的点荷载先算。未实测的数字一律不写。",
+   "h1": "宴会厅地毯：先算门幅、阻燃和吊装",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/guest-room-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/guest-room-carpet/",
+   "title": "客房地毯：色差、噪音、污渍三件事 – ADA Floor",
+   "meta_description": "酒店客房地毯定制：80 间房怎么对色、楼板隔音靠什么、保洁洗不掉的污渍怎么防。没实测的数字一律不写。",
+   "h1": "客房地毯：看色差、噪音和污渍这三件事",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/corridor-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/corridor-carpet/",
+   "title": "走廊地毯：行李车、收边与更换 – ADA Floor",
+   "meta_description": "酒店走廊地毯定制：按行李车集中荷载、墙根与门槛收边、单块更换三件事做构造。没有实测记录的数字一律不写。",
+   "h1": "走廊地毯：按行李车、收边和更换来设计",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/meeting-room-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/meeting-room-carpet/",
+   "title": "会议室与董事室地毯：边框、椅轮与对色 – ADA Floor",
+   "meta_description": "酒店会议室与董事室地毯定制：边框织进毯里、办公椅轮下的构造选择、与走廊前台共用同一个染批。没有报告的数值不声明。",
+   "h1": "会议室与董事会议室：边框、椅轮和对色在上机之前定",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/",
+   "title": "海湾项目地毯：沙特·阿联酋·卡塔尔·科威特 – ADA Floor",
+   "meta_description": "ADA Floor 按城市报价的海湾供货市场：每个市场看什么规范、货走哪个港、内陆段怎么接、随货哪些单据、以及当地不做安装这条口径。",
+   "h1": "市场",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/saudi-arabia/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/",
+   "title": "沙特供地毯：港口、批次、单据与商务条款 – ADA Floor",
+   "meta_description": "面向沙特项目的定制合同地毯：阿克斯明斯特与手工簇绒做法、批次控制、经吉达与达曼的运输、出口单据，以及 FOB／CIF／DDP。",
+   "h1": "沙特项目供地毯：我们到底是怎么把货做进这个国家的",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/",
+   "title": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子 – ADA Floor",
+   "meta_description": "面向阿联酋精装项目的定制地毯：分阶段整柜供货、替换批次、经杰贝阿里的运输与出口单据，以及 FOB／CIF／DDP 条款。",
+   "h1": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/saudi-arabia/riyadh/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/riyadh/",
+   "title": "利雅得项目供地毯：报审路径、内陆公路段、压缩的改造窗口 – ADA Floor",
+   "meta_description": "利雅得项目按需定制地毯：顾问报审怎么答、货经达曼或吉达转公路、SABER 与 SBC 801 的背景，以及不做零售与不做安装这条口径。",
+   "h1": "利雅得项目供地毯：报审路径、内陆公路段、压缩的改造窗口",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/saudi-arabia/jeddah/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/jeddah/",
+   "title": "吉达酒店项目供地毯：沙特订单的红海这一侧 – ADA Floor",
+   "meta_description": "吉达项目的定制合同地毯：红海到货、分期翻新、批次控制、SABER 与 SBC 801 的文件，以及没有库存与不做安装。",
+   "h1": "吉达酒店项目供地毯：沙特订单的红海这一侧",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/saudi-arabia/dammam/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/dammam/",
+   "title": "达曼与东部省供地毯：企业日历、就近港口、多栋分批 – ADA Floor",
+   "meta_description": "达曼、霍巴尔与宰赫兰的按需定制地毯：多栋统一规范、阿卜杜勒国王港到货、企业报审包、批次与阻燃依据，不做本地安装。",
+   "h1": "达曼与东部省供地毯：企业日历、就近港口、多栋分批",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/united-arab-emirates/dubai/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/dubai/",
+   "title": "迪拜地毯供货：按订单定制，与现货卷不是一回事 – ADA Floor",
+   "meta_description": "迪拜项目的定制地毯与方块毯：您的图案、对色与门幅、跨阶段批次控制、阿联酋消防规范背景。迪拜无现货、不做铺装。",
+   "h1": "迪拜地毯供货：按订单定制，与现货卷不是一回事",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/markets/united-arab-emirates/abu-dhabi/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/abu-dhabi/",
+   "title": "阿布扎比项目供地毯：以文件为导向的采购 – ADA Floor",
+   "meta_description": "阿布扎比项目的按需定制地毯：材料报审包、Estidama 与消防规范背景、度假村分期改造。不声明库存、展厅与铺装。",
+   "h1": "阿布扎比项目供地毯：以文件为导向的采购",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/contact/",
+   "url": "https://adafloorprojects.com/zh-hans/contact/",
+   "title": "中文询价表：要发什么、多久回复 – ADA Floor",
+   "meta_description": "面向中文买家的酒店地毯询价页：五样必需信息、提交后会收到什么、注册主体与联系方式，以及不公布价格与工期的口径。",
+   "h1": "中文询价：要发什么、会收到什么",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/faq-2026-12-18/",
+   "url": "https://adafloorprojects.com/applications/faq-2026-12-18/",
+   "title": "Hotel Carpet FAQ: Stairs, Origin Papers, Refurb Fire",
+   "meta_description": "Nosing profiles, laying direction on a flight, certificate of origin legalisation, fire duties while a hotel keeps trading, and through bills of lading.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/hotel-renovation-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/hotel-renovation-carpet/",
+   "title": "酒店改造地毯：不停业换地面，先定哪四件事 – ADA Floor",
+   "meta_description": "酒店改造换地毯和新建是两种题：楼里有人、日期由重新开业倒推。写清分批、对色、拆除后的基层、消防这四件事，以及报价前要给什么、我们不承担什么。",
+   "h1": "酒店改造地毯：不停业换地面，先定哪四件事",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/stairs-and-runners/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/stairs-and-runners/",
+   "title": "酒店楼梯地毯与走道毯：踏步、前沿与固定 – ADA Floor",
+   "meta_description": "楼梯是酒店里唯一大部分面积都是边的地面。写清前沿、接缝、图案对位、固定方式与备料怎么定，以及报价前必须给的梯段表。",
+   "h1": "酒店楼梯地毯与走道毯：踏步、踏步前沿与固定方式",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/mosque-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/mosque-carpet/",
+   "title": "清真寺地毯：按礼拜排布设计，不按一块地面 – ADA Floor",
+   "meta_description": "清真寺每天五次由赤脚的人使用。写清朝向轴、壁龛循环、接缝方向、跪压回弹与缸号留档怎么定，以及报价前要给的殿内图纸与九个输入。",
+   "h1": "清真寺地毯：按礼拜排布来设计，而不是按一块地面",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/office-carpet-tiles/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/office-carpet-tiles/",
+   "title": "办公方块毯：50×50、单块更换与架空地板 – ADA Floor",
+   "meta_description": "办公楼层用方块毯的理由只有一个：会改。写清缸号留档、单块换不露色带、椅轮压痕、接缝显形与分期交付怎么管，以及报价前必须给的图纸与基面情况。",
+   "h1": "办公方块毯：能真的单块换掉的那种",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/applications/residential-majlis-carpet/",
+   "url": "https://adafloorprojects.com/zh-hans/applications/residential-majlis-carpet/",
+   "title": "会客厅地毯：为一间没有家具的房间做 – ADA Floor",
+   "meta_description": "阿拉伯会客厅里没有椅子，地毯就是座位。写清L形转角的缝、素面显缝、坐压回弹、砂砾与咖啡渍怎么办，以及报价前要给的房间图与坐线。",
+   "h1": "会客厅地毯：为一间没有家具的房间做",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/projects/",
+   "url": "https://adafloorprojects.com/zh-hans/projects/",
+   "title": "酒店项目记录：17 家五星酒店的地毯出厂档案 – ADA Floor",
+   "meta_description": "ADA Floor 自制的五星酒店出厂档案：物业、开业时间、客房数、我们供了哪些区域与工艺，每格都来自我们自己的生产与出货文件。",
+   "h1": "酒店项目记录：17 家五星酒店的地毯出厂档案",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/zh-hans/brand/",
+   "url": "https://adafloorprojects.com/zh-hans/brand/",
+   "title": "品牌故事 — ADA Floor，2001 年起做定制地毯 – ADA Floor",
+   "meta_description": "ADA Floor 立足深圳，2001 年起做定制地毯设计与制造：佛山南海西樵自有工厂、41 个原创设计、17 家五星酒店与 6 座私宅档案。",
+   "h1": "品牌故事 — ADA Floor，2001 年起做定制地毯",
    "lang": "en",
    "is_project_page": false
   }
