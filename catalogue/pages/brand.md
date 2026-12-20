@@ -20,7 +20,7 @@ That is why a guest-room floor can read correctly under daylight and still hold 
 
 - 2019 — Registered 深圳艾达芙珞地毯有限公司 as the operating entity.
 
-- Today — Own 8,000 m² works in Xiqiao, Nanhai; showrooms in Shenzhen and Shanghai; 17 hotel and 6 private-residence projects in the archive; overseas work in the Middle East.
+- Today — Own ~7,000 m² works in Xiqiao, Nanhai; showrooms in Shenzhen and Shanghai; 17 hotel and 6 private-residence projects in the archive; overseas work in the Middle East.
 
 ## What we make
 
@@ -48,4 +48,4 @@ Talk to us about a project
 
 Related: about the registered entity · hotel carpet projects · specifications · contact
 
-Source: ADA Floor company profile dated 2026-11-25 (brand since 2001, operating entities, own 8,000 m² works in Xiqiao Nanhai, craft lines, 17 hotel and 6 private-residence projects, 41 original designs). Registered-entity licence facts on the about page. No founder name is published on this page.
+Source: ADA Floor company profile dated 2026-11-25 (brand since 2001, operating entities, own works in Xiqiao Nanhai, craft lines, 17 hotel and 6 private-residence projects, 41 original designs). Registered-entity licence facts on the about page. No founder name is published on this page. The ~7,000 m² workshop figure follows the area stated across the group’s other published sites; a first-hand document for it (lease or environmental filing) is still pending.

@@ -20,7 +20,7 @@ We state this early because buyers routinely conflate the two, and a contract si
 
 - Registration and correspondence address. The Luohu District address above is where the company is domiciled on its licence. Mail, invoices, and legal notices route there. It is an address of record; it is not a place where carpet is woven, and it should not be visited for a weaving inspection.
 
-- Production address. Weaving, carving, and finishing happen at our own works in Xiqiao, Nanhai District, Foshan — 8,000 m². Visitor access and witness tests can be arranged there.
+- Production address. Weaving, carving, and finishing happen at our own works in Xiqiao, Nanhai District, Foshan — ~7,000 m². Visitor access and witness tests can be arranged there.
 
 In practice this means three things for your paperwork. Your purchase order and commercial invoice carry the registered entity above. Your packing list and bill of lading carry the shipping address of the production site, which will not match. And if you or your third-party inspector wants to see the carpet before it ships, the destination is the production site, not Luohu. Tell us which document you are reconciling and we will send the matching details rather than one address for all three.
 
@@ -108,7 +108,7 @@ Most about pages in this trade are a photograph of a gate, a number of years, an
 
 - Founding year. The brand has worked in custom-carpet design and manufacturing since 2001. The registered entity on this licence was established 28 December 2020; the 2001 date refers to the brand’s work, not to this registration.
 
-- Factory. The weaving site is our own works in Xiqiao, Nanhai District, Foshan — 8,000 m²; the process stages are described below.
+- Factory. The weaving site is our own works in Xiqiao, Nanhai District, Foshan — ~7,000 m²; the process stages are described below.
 
 - Showrooms. We have viewing spaces in Shenzhen (Luohu) and Shanghai (Xuhui), by appointment.
 
@@ -169,4 +169,4 @@ Related: work with ADA Floor · hotel carpet specifications · carpet test repor
 | Fibre selection | Wool, viscose, lyocell, silk, blends; sisal and jute; the seven selection criteria | Blend ratios, face weight ranges, pile height ranges | Specifications, H4 |
 | Process control | Six-stage sequence; on-site light sample confirmation; spec sheet signed before production | Named intermediate inspection points and their tolerances | #quality below, For partners |
 | Testing | Standard families a Gulf specifier cites: EN 13501-1, ASTM E648, NFPA 701 | Which reports we physically hold, with numbers, grades, dates | Test reports, H3 |
-| People and history | Brand since 2001; own 8,000 m² works in Xiqiao; showrooms in Shenzhen and Shanghai; one contact per project from brief through reorder | Founder identity, team size, headcount | Not published until cleared |
+| People and history | Brand since 2001; own ~7,000 m² works in Xiqiao; showrooms in Shenzhen and Shanghai; one contact per project from brief through reorder | Founder identity, team size, headcount | Not published until cleared |
