@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-18",
- "count": 194,
+ "generated": "2026-12-21",
+ "count": 198,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -150,6 +150,14 @@
   {
    "path": "/index-saudi-arabia-2027-riyadh-front/",
    "url": "https://adafloorprojects.com/index-saudi-arabia-2027-riyadh-front/"
+  },
+  {
+   "path": "/world-container-index-17-dec-2026/",
+   "url": "https://adafloorprojects.com/world-container-index-17-dec-2026/"
+  },
+  {
+   "path": "/hormuz-threat-rating-20-dec-2026/",
+   "url": "https://adafloorprojects.com/hormuz-threat-rating-20-dec-2026/"
   },
   {
    "path": "/",
@@ -644,10 +652,6 @@
    "url": "https://adafloorprojects.com/applications/stairs-and-runners/"
   },
   {
-   "path": "/ar-tufted-vs-axminster/",
-   "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/"
-  },
-  {
    "path": "/ar/carpet-take-off-net-area-vs-order-quantity/",
    "url": "https://adafloorprojects.com/ar/carpet-take-off-net-area-vs-order-quantity/"
   },
@@ -778,6 +782,18 @@
   {
    "path": "/zh-hans/brand/",
    "url": "https://adafloorprojects.com/zh-hans/brand/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-19/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-19/"
+  },
+  {
+   "path": "/insights/faq-2026-12-20/",
+   "url": "https://adafloorprojects.com/insights/faq-2026-12-20/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-21/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-21/"
   }
  ],
  "failed": []

@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -331,6 +331,24 @@
    "url": "https://adafloorprojects.com/index-saudi-arabia-2027-riyadh-front/",
    "title": "INDEX Saudi Arabia Returns to Riyadh Front Sept 2027",
    "meta_description": "dmg events lists INDEX Saudi Arabia for 11–13 September 2027 at Riyadh Front, with hospitality and workplace shows in the same window.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/world-container-index-17-dec-2026/",
+   "url": "https://adafloorprojects.com/world-container-index-17-dec-2026/",
+   "title": "World Container Index Rose 6% to $4,609 per 40ft",
+   "meta_description": "Drewrys World Container Index rose 6% to $4,609 per 40ft container on 17 December 2026, its third weekly rise. What floorcovering buyers should check.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/hormuz-threat-rating-20-dec-2026/",
+   "url": "https://adafloorprojects.com/hormuz-threat-rating-20-dec-2026/",
+   "title": "Hormuz Threat Rating Held Severe Through December 20",
+   "meta_description": "The Gulf maritime threat rating stayed SEVERE through 20 December in JMIC update 124. What floorcovering buyers should check on Gulf-bound orders.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
@@ -1443,15 +1461,6 @@
    "is_project_page": false
   },
   {
-   "path": "/ar-tufted-vs-axminster/",
-   "url": "https://adafloorprojects.com/ar-tufted-vs-axminster/",
-   "title": "الفرق بين الموكيت المدقوق والمنسوج للفنادق | ADA Floor",
-   "meta_description": "أيّ البنيين يليق بمساحة فندقكم: المدقوق يدويًا أم المنسوج أكسمنستر؟ مقارنة بلا أرقام غير موثّقة: حرية النقشة، ثبات التكرار، سرعة العينة، وحدود كلٍّ منهما.",
-   "h1": "الفرق بين الموكيت المدقوق والمنسوج: أيّ بناء يليق بكل مساحة في مشروعكم",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
    "path": "/ar/carpet-take-off-net-area-vs-order-quantity/",
    "url": "https://adafloorprojects.com/ar/carpet-take-off-net-area-vs-order-quantity/",
    "title": "حساب السجاد بالمتر: لماذا تزيد كمية الموكيت عن مساحة الغرفة",
@@ -1745,6 +1754,33 @@
    "title": "品牌故事 — ADA Floor，2001 年起做定制地毯 – ADA Floor",
    "meta_description": "ADA Floor 立足深圳，2001 年起做定制地毯设计与制造：佛山南海西樵自有工厂、41 个原创设计、17 家五星酒店与 6 座私宅档案。",
    "h1": "品牌故事 — ADA Floor，2001 年起做定制地毯",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-19/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-19/",
+   "title": "Hotel Carpet FAQ: Curves, Spec Drafts, Gauge",
+   "meta_description": "Curved walls versus recessed niches, what a specification draft covers, machine gauge, and what an unverified construction row risks at handover.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/insights/faq-2026-12-20/",
+   "url": "https://adafloorprojects.com/insights/faq-2026-12-20/",
+   "title": "Hotel Carpet FAQ: Schedule Rows, As-Built Recuts, Handover",
+   "meta_description": "Five questions on what a carpet schedule and a live site commit you to: extent versus format, as-built re-cuts, trade order and the fitting window.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-21/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-21/",
+   "title": "Hotel Carpet FAQ: Crate Marks, Table B, Fire Assembly",
+   "meta_description": "Crate marks against paperwork, unverified constructions, survey-measured tolerance, an unknown pattern repeat and the tested fire assembly.",
+   "h1": "",
    "lang": "en",
    "is_project_page": false
   }
