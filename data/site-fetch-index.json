@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -349,6 +349,15 @@
    "url": "https://adafloorprojects.com/hormuz-threat-rating-20-dec-2026/",
    "title": "Hormuz Threat Rating Held Severe Through December 20",
    "meta_description": "The Gulf maritime threat rating stayed SEVERE through 20 December in JMIC update 124. What floorcovering buyers should check on Gulf-bound orders.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/maersk-far-east-asia-oman-surcharge-jan-2027/",
+   "url": "https://adafloorprojects.com/maersk-far-east-asia-oman-surcharge-jan-2027/",
+   "title": "Maersk Dated an Oman Peak Surcharge to January 2027",
+   "meta_description": "Maersk published peak season surcharge levels for Far East Asia to Oman cargo from 1 January 2027. What to check before booking a January sailing.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
@@ -1780,6 +1789,24 @@
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-21/",
    "title": "Hotel Carpet FAQ: Crate Marks, Table B, Fire Assembly",
    "meta_description": "Crate marks against paperwork, unverified constructions, survey-measured tolerance, an unknown pattern repeat and the tested fire assembly.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/carpet-transshipment-in-the-gulf/",
+   "url": "https://adafloorprojects.com/ar/carpet-transshipment-in-the-gulf/",
+   "title": "حاوية الموكيت إلى الخليج: مَن يملكها في كلّ مرحلة من الطريق",
+   "meta_description": "قد تقف حاوية الموكيت المتّجهة إلى مشروع خليجي عند ميناء وسيط قبل مينائها الأخير. ما الذي يحدّد مَن يملك الحمولة والتبعة والأوراق في كلّ مرحلة، قبل الحجز.",
+   "h1": "حاوية الموكيت إلى الخليج: مَن يملكها في كلّ مرحلة من الطريق",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-22/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-22/",
+   "title": "Hotel Carpet FAQ: Stair Egress, Emission Rows, Sample Slots",
+   "meta_description": "Approval round budgeting, stair egress fixings, emissions and static rows, a late importer change, and the crew behind a floor format.",
    "h1": "",
    "lang": "en",
    "is_project_page": false

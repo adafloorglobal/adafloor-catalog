@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-21",
- "count": 198,
+ "generated": "2026-12-22",
+ "count": 201,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -158,6 +158,10 @@
   {
    "path": "/hormuz-threat-rating-20-dec-2026/",
    "url": "https://adafloorprojects.com/hormuz-threat-rating-20-dec-2026/"
+  },
+  {
+   "path": "/maersk-far-east-asia-oman-surcharge-jan-2027/",
+   "url": "https://adafloorprojects.com/maersk-far-east-asia-oman-surcharge-jan-2027/"
   },
   {
    "path": "/",
@@ -794,6 +798,14 @@
   {
    "path": "/specifications/faq-2026-12-21/",
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-21/"
+  },
+  {
+   "path": "/ar/carpet-transshipment-in-the-gulf/",
+   "url": "https://adafloorprojects.com/ar/carpet-transshipment-in-the-gulf/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-22/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-22/"
   }
  ],
  "failed": []
