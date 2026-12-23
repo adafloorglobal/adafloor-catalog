@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -359,6 +359,15 @@
    "title": "Maersk Dated an Oman Peak Surcharge to January 2027",
    "meta_description": "Maersk published peak season surcharge levels for Far East Asia to Oman cargo from 1 January 2027. What to check before booking a January sailing.",
    "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/xeneta-asia-europe-schedule-reliability-december/",
+   "url": "https://adafloorprojects.com/xeneta-asia-europe-schedule-reliability-december/",
+   "title": "Xeneta: Only 6.4% of Asia–Europe Sailings On Time in December",
+   "meta_description": "Xeneta reports 6.4% schedule reliability Far East to North Europe for December to date. What Gulf project buyers should check before committing dates.",
+   "h1": "Xeneta: Only 6.4% of Asia–Europe Sailings On Time in December",
    "lang": "en",
    "is_project_page": false
   },
@@ -1807,6 +1816,15 @@
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-22/",
    "title": "Hotel Carpet FAQ: Stair Egress, Emission Rows, Sample Slots",
    "meta_description": "Approval round budgeting, stair egress fixings, emissions and static rows, a late importer change, and the crew behind a floor format.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-23/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-23/",
+   "title": "Hotel Carpet FAQ: Martindale Rows, Backing Swaps, Hub Holds",
+   "meta_description": "Carpet abrasion rows, a backing change after approval, a container held at a hub, who keeps each colour record, and posting a floor piece for matching.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
