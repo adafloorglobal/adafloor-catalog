@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -368,6 +368,24 @@
    "title": "Xeneta: Only 6.4% of Asia–Europe Sailings On Time in December",
    "meta_description": "Xeneta reports 6.4% schedule reliability Far East to North Europe for December to date. What Gulf project buyers should check before committing dates.",
    "h1": "Xeneta: Only 6.4% of Asia–Europe Sailings On Time in December",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/how-to-split-carpet-construction-across-a-hotel/",
+   "url": "https://adafloorprojects.com/how-to-split-carpet-construction-across-a-hotel/",
+   "title": "How to Split Carpet Construction Across a Hotel Project",
+   "meta_description": "A hotel has four or more traffic zones. One carpet construction does not fit them all. How to split by zone and what to write in your RFQ.",
+   "h1": "How to Split Carpet Construction Across a Hotel Project",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/drewry-7-percent-blank-sailings-east-west-jan/",
+   "url": "https://adafloorprojects.com/drewry-7-percent-blank-sailings-east-west-jan/",
+   "title": "Drewry Tracks 7% Blank Sailings on East-West Routes",
+   "meta_description": "Drewry expects 7% of planned East-West sailings to be cancelled between week 52 and mid-January; what carpet buyers should check.",
+   "h1": "Drewry Tracks 7% Blank Sailings on East-West Routes",
    "lang": "en",
    "is_project_page": false
   },
@@ -1825,6 +1843,15 @@
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-23/",
    "title": "Hotel Carpet FAQ: Martindale Rows, Backing Swaps, Hub Holds",
    "meta_description": "Carpet abrasion rows, a backing change after approval, a container held at a hub, who keeps each colour record, and posting a floor piece for matching.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/applications/faq-2026-12-24/",
+   "url": "https://adafloorprojects.com/applications/faq-2026-12-24/",
+   "title": "Hotel Carpet FAQ: Runner Routes, No-Drill Stairs, Zones",
+   "meta_description": "Runners over an existing hard floor, holding stair carpet without drilling, what stays common across zones, and where Oman goods land.",
    "h1": "",
    "lang": "en",
    "is_project_page": false

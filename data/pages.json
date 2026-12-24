@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-23",
- "count": 203,
+ "generated": "2026-12-24",
+ "count": 206,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -166,6 +166,14 @@
   {
    "path": "/xeneta-asia-europe-schedule-reliability-december/",
    "url": "https://adafloorprojects.com/xeneta-asia-europe-schedule-reliability-december/"
+  },
+  {
+   "path": "/how-to-split-carpet-construction-across-a-hotel/",
+   "url": "https://adafloorprojects.com/how-to-split-carpet-construction-across-a-hotel/"
+  },
+  {
+   "path": "/drewry-7-percent-blank-sailings-east-west-jan/",
+   "url": "https://adafloorprojects.com/drewry-7-percent-blank-sailings-east-west-jan/"
   },
   {
    "path": "/",
@@ -814,6 +822,10 @@
   {
    "path": "/specifications/faq-2026-12-23/",
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-23/"
+  },
+  {
+   "path": "/applications/faq-2026-12-24/",
+   "url": "https://adafloorprojects.com/applications/faq-2026-12-24/"
   }
  ],
  "failed": []
