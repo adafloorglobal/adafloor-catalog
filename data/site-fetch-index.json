@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -386,6 +386,15 @@
    "title": "Drewry Tracks 7% Blank Sailings on East-West Routes",
    "meta_description": "Drewry expects 7% of planned East-West sailings to be cancelled between week 52 and mid-January; what carpet buyers should check.",
    "h1": "Drewry Tracks 7% Blank Sailings on East-West Routes",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/eudr-application-30-december-2026/",
+   "url": "https://adafloorprojects.com/eudr-application-30-december-2026/",
+   "title": "EU Deforestation Rule Applies From 30 December 2026",
+   "meta_description": "The EU deforestation rule binds large and mid-size operators from 30 December 2026; what Gulf floor-spec buyers should check with suppliers this week.",
+   "h1": "EU Deforestation Rule Applies From 30 December 2026",
    "lang": "en",
    "is_project_page": false
   },
@@ -1852,6 +1861,24 @@
    "url": "https://adafloorprojects.com/applications/faq-2026-12-24/",
    "title": "Hotel Carpet FAQ: Runner Routes, No-Drill Stairs, Zones",
    "meta_description": "Runners over an existing hard floor, holding stair carpet without drilling, what stays common across zones, and where Oman goods land.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/how-to-split-carpet-construction-across-a-hotel/",
+   "url": "https://adafloorprojects.com/ar/how-to-split-carpet-construction-across-a-hotel/",
+   "title": "بنية الموكيت في الفندق: منطقة منطقة، لا خيارٌ واحد لكلّ المبنى",
+   "meta_description": "البهو وقاعة الاحتفالات والممرّ وغرف النزلاء مناطق مختلفة الحركة. كيف تُطلب بنية موكيت لكلّ منطقة في مشروع فندقي، وما الذي يتغيّر في طلب العروض.",
+   "h1": "بنية الموكيت في الفندق: منطقة منطقة، لا خيارٌ واحد لكلّ المبنى",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-25/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-25/",
+   "title": "Hotel Carpet FAQ: Weighed Figures, Bind, Test Dates",
+   "meta_description": "Face weight weighed or derived, tufted bind without a pull test, what a reports conditions block covers, and who holds the Saudi file before sailing.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
