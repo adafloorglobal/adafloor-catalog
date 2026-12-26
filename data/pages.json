@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-25",
- "count": 209,
+ "generated": "2026-12-26",
+ "count": 211,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -178,6 +178,10 @@
   {
    "path": "/eudr-application-30-december-2026/",
    "url": "https://adafloorprojects.com/eudr-application-30-december-2026/"
+  },
+  {
+   "path": "/blue-nile-india-jeddah/",
+   "url": "https://adafloorprojects.com/blue-nile-india-jeddah/"
   },
   {
    "path": "/",
@@ -838,6 +842,10 @@
   {
    "path": "/specifications/faq-2026-12-25/",
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-25/"
+  },
+  {
+   "path": "/applications/faq-2026-12-26/",
+   "url": "https://adafloorprojects.com/applications/faq-2026-12-26/"
   }
  ],
  "failed": []
