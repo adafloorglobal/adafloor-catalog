@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -422,6 +422,15 @@
    "title": "DOMOTEX Goes Biennial: No Hannover Edition in 2027",
    "meta_description": "DOMOTEXs organiser moved Hannover to a two-year cycle, so the next German edition is January 2028. What a 2027 sourcing trip should check instead.",
    "h1": "DOMOTEX’s organiser moved the Hannover flooring fair onto a two-year cycle, which leaves no 2027 edition in Germany and puts the next one at 17–20 January 2028.",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/index-dubai-hotel-show-moves-to-june-2027/",
+   "url": "https://adafloorprojects.com/index-dubai-hotel-show-moves-to-june-2027/",
+   "title": "INDEX Dubai and The Hotel Show Move to June 2027 – ADA Floor",
+   "meta_description": "",
+   "h1": "INDEX Dubai, The Hotel Show and WORKSPACE now list one new date: 1–3 June 2027 at the Dubai World Trade Centre.",
    "lang": "en",
    "is_project_page": false
   },
@@ -1933,6 +1942,24 @@
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-28/",
    "title": "Hotel Carpet FAQ: Operator Specs, Equivalence, Papers, Dust",
    "meta_description": "Operator standards, an equivalent bid report, the papers that travel with the goods, construction dust, and a cushion bought separately.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/ar/reading-a-hotel-carpet-supply-record/",
+   "url": "https://adafloorprojects.com/ar/reading-a-hotel-carpet-supply-record/",
+   "title": "سجل توريد الموكيت: يحسم هل يمكن بناؤه، لا هل يُعتمد في بلدكم",
+   "meta_description": "سجل توريد الموكيت يحسم هل يمكن بناء الأرضية التي رسمتموها، لا هل تُعتمد في بلدكم. خمسة سطور تُقرأ قبل الصورة، وأربعة أمورٍ لا يحسمها أي سجلّ.",
+   "h1": "سجل توريد الموكيت: يحسم هل يمكن بناؤه، لا هل يُعتمد في بلدكم",
+   "lang": "ar",
+   "is_project_page": false
+  },
+  {
+   "path": "/specifications/faq-2026-12-29/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-29/",
+   "title": "Hotel Carpet FAQ: Seam Lines, Shade Clauses, Duty Bases",
+   "meta_description": "Seam direction against seam placement, a zero-shade tender clause we decline, the duty base, and a sample parcel stuck at courier customs.",
    "h1": "",
    "lang": "en",
    "is_project_page": false

@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-28",
- "count": 215,
+ "generated": "2026-12-29",
+ "count": 218,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -190,6 +190,10 @@
   {
    "path": "/domotex-hannover-biennial-2028-no-2027-edition/",
    "url": "https://adafloorprojects.com/domotex-hannover-biennial-2028-no-2027-edition/"
+  },
+  {
+   "path": "/index-dubai-hotel-show-moves-to-june-2027/",
+   "url": "https://adafloorprojects.com/index-dubai-hotel-show-moves-to-june-2027/"
   },
   {
    "path": "/",
@@ -862,6 +866,14 @@
   {
    "path": "/specifications/faq-2026-12-28/",
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-28/"
+  },
+  {
+   "path": "/ar/reading-a-hotel-carpet-supply-record/",
+   "url": "https://adafloorprojects.com/ar/reading-a-hotel-carpet-supply-record/"
+  },
+  {
+   "path": "/specifications/faq-2026-12-29/",
+   "url": "https://adafloorprojects.com/specifications/faq-2026-12-29/"
   }
  ],
  "failed": []
