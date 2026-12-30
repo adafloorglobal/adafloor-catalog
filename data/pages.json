@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-29",
- "count": 218,
+ "generated": "2026-12-30",
+ "count": 219,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -194,6 +194,10 @@
   {
    "path": "/index-dubai-hotel-show-moves-to-june-2027/",
    "url": "https://adafloorprojects.com/index-dubai-hotel-show-moves-to-june-2027/"
+  },
+  {
+   "path": "/sohar-empty-return-restriction/",
+   "url": "https://adafloorprojects.com/sohar-empty-return-restriction/"
   },
   {
    "path": "/",
@@ -760,10 +764,6 @@
    "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/"
   },
   {
-   "path": "/zh-hans/markets/united-arab-emirates/",
-   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/"
-  },
-  {
    "path": "/zh-hans/markets/saudi-arabia/riyadh/",
    "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/riyadh/"
   },
@@ -874,7 +874,13 @@
   {
    "path": "/specifications/faq-2026-12-29/",
    "url": "https://adafloorprojects.com/specifications/faq-2026-12-29/"
+  },
+  {
+   "path": "/markets/faq-2026-12-30/",
+   "url": "https://adafloorprojects.com/markets/faq-2026-12-30/"
   }
  ],
- "failed": []
+ "failed": [
+  "/zh-hans/markets/united-arab-emirates/"
+ ]
 }

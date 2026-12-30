@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -431,6 +431,15 @@
    "title": "INDEX Dubai and The Hotel Show Move to June 2027 – ADA Floor",
    "meta_description": "",
    "h1": "INDEX Dubai, The Hotel Show and WORKSPACE now list one new date: 1–3 June 2027 at the Dubai World Trade Centre.",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/sohar-empty-return-restriction/",
+   "url": "https://adafloorprojects.com/sohar-empty-return-restriction/",
+   "title": "Sohar Stops Empty Returns for GCC-Bound Transit Cargo",
+   "meta_description": "Omans Sohar terminal now bars empty container returns from GCC-bound transit cargo. What floorcovering buyers should re-check before booking.",
+   "h1": "",
    "lang": "en",
    "is_project_page": false
   },
@@ -1704,15 +1713,6 @@
    "is_project_page": false
   },
   {
-   "path": "/zh-hans/markets/united-arab-emirates/",
-   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/",
-   "title": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子 – ADA Floor",
-   "meta_description": "面向阿联酋精装项目的定制地毯：分阶段整柜供货、替换批次、经杰贝阿里的运输与出口单据，以及 FOB／CIF／DDP 条款。",
-   "h1": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子",
-   "lang": "en",
-   "is_project_page": false
-  },
-  {
    "path": "/zh-hans/markets/saudi-arabia/riyadh/",
    "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/riyadh/",
    "title": "利雅得项目供地毯：报审路径、内陆公路段、压缩的改造窗口 – ADA Floor",
@@ -1963,7 +1963,18 @@
    "h1": "",
    "lang": "en",
    "is_project_page": false
+  },
+  {
+   "path": "/markets/faq-2026-12-30/",
+   "url": "https://adafloorprojects.com/markets/faq-2026-12-30/",
+   "title": "Hotel Carpet FAQ: Take-off Lines, Hub Empties, Crating Papers",
+   "meta_description": "Take-off area against cutting quantity, Sohar empty returns on transit cargo, crating timber papers, lift-capped rolls, and moved fair dates.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
   }
  ],
- "failed": []
+ "failed": [
+  "/zh-hans/markets/united-arab-emirates/"
+ ]
 }
