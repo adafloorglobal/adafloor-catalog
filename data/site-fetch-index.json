@@ -1,6 +1,6 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -439,6 +439,15 @@
    "url": "https://adafloorprojects.com/sohar-empty-return-restriction/",
    "title": "Sohar Stops Empty Returns for GCC-Bound Transit Cargo",
    "meta_description": "Omans Sohar terminal now bars empty container returns from GCC-bound transit cargo. What floorcovering buyers should re-check before booking.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
+   "path": "/saudi-storage-free-time-60-days/",
+   "url": "https://adafloorprojects.com/saudi-storage-free-time-60-days/",
+   "title": "Saudi Storage Free Time Extended for 60 Days",
+   "meta_description": "Mawani has extended temporary storage free time at selected Saudi ports from 26 December. What Gulf-bound floorcovering buyers should re-check before booking.",
    "h1": "",
    "lang": "en",
    "is_project_page": false
@@ -1713,6 +1722,15 @@
    "is_project_page": false
   },
   {
+   "path": "/zh-hans/markets/united-arab-emirates/",
+   "url": "https://adafloorprojects.com/zh-hans/markets/united-arab-emirates/",
+   "title": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子 – ADA Floor",
+   "meta_description": "面向阿联酋精装项目的定制地毯：分阶段整柜供货、替换批次、经杰贝阿里的运输与出口单据，以及 FOB／CIF／DDP 条款。",
+   "h1": "阿联酋供地毯：方块毯、翻新卷，以及分批到达的柜子",
+   "lang": "en",
+   "is_project_page": false
+  },
+  {
    "path": "/zh-hans/markets/saudi-arabia/riyadh/",
    "url": "https://adafloorprojects.com/zh-hans/markets/saudi-arabia/riyadh/",
    "title": "利雅得项目供地毯：报审路径、内陆公路段、压缩的改造窗口 – ADA Floor",
@@ -1972,9 +1990,16 @@
    "h1": "",
    "lang": "en",
    "is_project_page": false
+  },
+  {
+   "path": "/for-partners/faq-2026-12-31/",
+   "url": "https://adafloorprojects.com/for-partners/faq-2026-12-31/",
+   "title": "Hotel Carpet FAQ: Payment Splits, Snag Sheets, Ageing Quotes",
+   "meta_description": "Payment structure, the sheet that settles a snag list, what an aged quotation never fixed, which stages compress, and what a port notice changes.",
+   "h1": "",
+   "lang": "en",
+   "is_project_page": false
   }
  ],
- "failed": [
-  "/zh-hans/markets/united-arab-emirates/"
- ]
+ "failed": []
 }
