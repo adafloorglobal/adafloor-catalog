@@ -1,7 +1,7 @@
 {
  "site": "https://adafloorprojects.com",
- "generated": "2026-12-31",
- "count": 222,
+ "generated": "2027-01-01",
+ "count": 225,
  "pages": [
   {
    "path": "/how-to-read-a-carpet-spec-sheet/",
@@ -202,6 +202,10 @@
   {
    "path": "/saudi-storage-free-time-60-days/",
    "url": "https://adafloorprojects.com/saudi-storage-free-time-60-days/"
+  },
+  {
+   "path": "/world-container-index-31-dec-2026/",
+   "url": "https://adafloorprojects.com/world-container-index-31-dec-2026/"
   },
   {
    "path": "/",
@@ -890,6 +894,14 @@
   {
    "path": "/for-partners/faq-2026-12-31/",
    "url": "https://adafloorprojects.com/for-partners/faq-2026-12-31/"
+  },
+  {
+   "path": "/ar/five-star-hotel-carpet-second-round/",
+   "url": "https://adafloorprojects.com/ar/five-star-hotel-carpet-second-round/"
+  },
+  {
+   "path": "/applications/faq-2027-01-01/",
+   "url": "https://adafloorprojects.com/applications/faq-2027-01-01/"
   }
  ],
  "failed": []
